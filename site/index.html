@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>기획·마케팅 채용 모음</title>
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#18211d;--sub:#5d6963;--line:#dfe4e0;--accent:#0b6b4f;--soft:#e2f1ea;--warn:#8a4b00;--warnbg:#fdf0dc;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#121614;--card:#1b211e;--ink:#e8edea;--sub:#a0aca6;--line:#2f3833;--accent:#6fd3ae;--soft:#1d3a30;--warn:#f0bd78;--warnbg:#3a2c16;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:920px;margin:0 auto;padding:28px 16px 64px}
+h1{font-size:1.5rem;margin:0;letter-spacing:-.02em}
+.sub{color:var(--sub);font-size:.875rem;margin:4px 0 20px}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tabs{display:flex;gap:20px;border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;padding:10px 0;color:var(--sub);white-space:nowrap}
+.tabs [aria-pressed=true]{color:var(--ink);font-weight:700;border-color:var(--accent)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 10px}
+.bar input,.bar select{height:44px;border:1px solid var(--line);border-radius:8px;background:var(--card);padding:0 12px;min-width:0}
+.bar input{flex:1 1 220px}.bar select{flex:0 1 170px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chips button{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:7px 14px;font-size:.875rem}
+.chips [aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:600}
+.note{background:var(--warnbg);color:var(--warn);border-radius:8px;padding:10px 14px;font-size:.875rem;margin:0 0 14px}
+ul{list-style:none;margin:0;padding:0}
+#list li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:10px;display:flex;gap:14px;align-items:flex-start}
+.body{flex:1;min-width:0}
+.co{font-size:.875rem;color:var(--sub)}
+.new{color:var(--accent);font-weight:700;margin-left:6px}
+.body a{color:inherit;font-weight:650;font-size:1.0625rem;text-decoration:none;display:block;margin:2px 0 8px}
+.body a:hover{text-decoration:underline}
+.tags{display:flex;flex-wrap:wrap;gap:6px;font-size:.8125rem}
+.tags span{padding:2px 8px;border-radius:5px;background:var(--bg);color:var(--sub)}
+.tags .key{background:var(--soft);color:var(--accent);font-weight:600}
+.tags .soon{background:var(--warnbg);color:var(--warn);font-weight:600}
+.why{font-size:.8125rem;color:var(--warn);margin:8px 0 0}
+.act{display:flex;flex-direction:column;gap:6px}
+.act button{border:1px solid var(--line);background:none;border-radius:7px;font-size:.8125rem;padding:6px 10px;color:var(--sub);white-space:nowrap}
+.act [aria-pressed=true]{background:var(--soft);color:var(--accent);border-color:var(--accent);font-weight:600}
+.empty{text-align:center;color:var(--sub);padding:56px 16px}
+details{margin-top:32px;font-size:.875rem;color:var(--sub)}summary{cursor:pointer;padding:8px 0}
+#src{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:4px 20px}
+#src li{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line);padding:6px 0}
+#src a{color:inherit}#src .bad{color:var(--warn)}
+@media(max-width:520px){#list li{flex-direction:column}.act{flex-direction:row}.bar select{flex:1 1 40%}}
+</style>
+</head>
+<body>
+<main>
+<h1>기획·마케팅 채용 모음</h1>
+<p class="sub" id="updated">불러오는 중</p>
+<div class="tabs" id="tabs"></div>
+<div class="bar">
+  <input id="q" type="search" placeholder="회사나 공고 제목 검색" aria-label="회사나 공고 제목 검색">
+  <select id="co" aria-label="회사"></select>
+  <select id="emp" aria-label="채용 형태"></select>
+  <select id="sort" aria-label="정렬"><option value="new">최근 등록 순</option><option value="due">마감 임박 순</option></select>
+</div>
+<div class="chips" id="chips"></div>
+<p class="note" id="note" hidden></p>
+<ul id="list"></ul>
+<details><summary id="srcsum"></summary><ul id="src"></ul></details>
+</main>
+<script>
+const ROLE={ai:"AI 운영·기타",pm:"서비스 기획·PM",content:"콘텐츠",marketing:"마케팅",biz:"사업·전략"};
+const EMP={regular:"정규직 등",contract:"계약직",intern_convert:"채용연계형 인턴",intern:"인턴",assistant:"어시스턴트(단기)"};
+const TABS={match:"조건 일치",check:"확인 필요",saved:"저장",applied:"지원 완료",hidden:"숨김"};
+const $=id=>document.getElementById(id);
+let marks={};try{marks=JSON.parse(localStorage.getItem("job-marks"))||{}}catch{}
+let D={jobs:[],sources:[]},tab="match",roles=new Set(),aiOnly=false;
+const today=new Date().toLocaleDateString("sv-SE",{timeZone:"Asia/Seoul"});
+const days=(a,b)=>Math.round((Date.parse(a)-Date.parse(b))/864e5);
+function el(t,p={},...kids){const e=document.createElement(t);for(const[k,v]of Object.entries(p))k.startsWith("aria")?e.setAttribute(k,v):e[k]=v;e.append(...kids.filter(k=>k!=null&&k!==false));return e}
+function inTab(j,t){const m=marks[j.id];return t==="match"||t==="check"?j.status===t&&m!=="hidden"&&m!=="applied":m===t}
+function expLabel(j){return j.exp==="new"?"신입 가능":j.exp==="any"?"경력 무관":j.exp==="career"?(j.years?`경력 ${j.years}년 이상`:"경력"):"경력 요건 미표시"}
+function mark(j,v){marks[j.id]===v?delete marks[j.id]:marks[j.id]=v;try{localStorage.setItem("job-marks",JSON.stringify(marks))}catch{}render()}
+function render(){
+  $("tabs").replaceChildren(...Object.entries(TABS).map(([k,n])=>el("button",{"aria-pressed":tab===k,onclick(){tab=k;render()}},`${n} ${D.jobs.filter(j=>inTab(j,k)).length}`)));
+  $("chips").replaceChildren(
+    el("button",{"aria-pressed":aiOnly,onclick(){aiOnly=!aiOnly;render()}},"AI 관련만"),
+    ...Object.entries(ROLE).map(([k,n])=>el("button",{"aria-pressed":roles.has(k),onclick(){roles.has(k)?roles.delete(k):roles.add(k);render()}},n)));
+  const q=$("q").value.trim().toLowerCase(),co=$("co").value,emp=$("emp").value;
+  const L=D.jobs.filter(j=>inTab(j,tab)&&(!aiOnly||j.ai)&&(!roles.size||roles.has(j.role))&&(!co||j.source===co)&&(!emp||j.emp===emp)&&(!q||(j.company+" "+j.title).toLowerCase().includes(q)));
+  if($("sort").value==="due")L.sort((a,b)=>(a.deadline||"9999").localeCompare(b.deadline||"9999"));
+  $("note").hidden=tab!=="check";$("note").textContent="직무는 맞지만 경력 요건이나 인턴 전환 여부를 자동으로 확인하지 못한 공고입니다. 원문에서 확인하세요.";
+  $("list").replaceChildren(...L.map(j=>{
+    const left=j.deadline?days(j.deadline,today):null,m=marks[j.id];
+    const b=(v,n)=>el("button",{"aria-pressed":m===v,"aria-label":`${j.title} ${n}`,onclick(){mark(j,v)}},n);
+    return el("li",{},el("div",{className:"body"},
+      el("div",{className:"co"},j.company,days(today,j.posted||j.first_seen)<=2&&el("span",{className:"new"},"새 공고")),
+      el("a",{href:/^https?:/.test(j.url)?j.url:"#",target:"_blank",rel:"noopener noreferrer"},j.title),
+      el("div",{className:"tags"},j.ai&&el("span",{className:"key"},"AI"),el("span",{className:"key"},ROLE[j.role]),
+        el("span",{},expLabel(j)),j.emp!=="regular"&&el("span",{},EMP[j.emp]),
+        el("span",{className:left!==null&&left<=5?"soon":""},left===null?"마감일 미표시":left===0?"오늘 마감":`${+j.deadline.slice(5,7)}월 ${+j.deadline.slice(8)}일 마감`),
+        el("span",{},(d=>`${+d.slice(5,7)}월 ${+d.slice(8)}일 ${j.posted?"등록":"발견"}`)(j.posted||j.first_seen)),
+        j.location&&el("span",{},j.location)),
+      j.why&&el("p",{className:"why"},j.why)),
+      el("div",{className:"act"},b("saved","저장"),b("applied","지원 완료"),b("hidden","숨김")))}));
+  if(!L.length)$("list").append(el("li",{className:"empty"},!D.updated?"아직 수집한 공고가 없습니다. README의 수집 방법을 따라 한 번 실행하세요.":D.jobs.some(j=>inTab(j,tab))?"필터에 맞는 공고가 없습니다. 필터를 줄여 보세요.":"이 목록은 비어 있습니다."));
+}
+function setup(){
+  D.jobs=D.jobs.filter(j=>!j.deadline||j.deadline>=today);
+  $("updated").textContent=D.updated?`${new Date(D.updated).toLocaleString("ko-KR",{timeZone:"Asia/Seoul",month:"long",day:"numeric",hour:"numeric",minute:"2-digit"})} 업데이트`:"수집 전";
+  const opt=(v,n)=>el("option",{value:v},n);
+  $("co").replaceChildren(opt("","모든 회사"),...D.sources.filter(s=>D.jobs.some(j=>j.source===s.id)).map(s=>opt(s.id,s.name)));
+  $("emp").replaceChildren(opt("","모든 채용 형태"),...Object.entries(EMP).map(([k,n])=>opt(k,n)));
+  const bad=D.sources.filter(s=>s.status!=="ok").length;
+  $("srcsum").textContent=`수집 대상 회사 ${D.sources.length}곳${bad?`, ${bad}곳은 직접 확인 필요`:""}`;
+  $("src").replaceChildren(...D.sources.map(s=>el("li",{title:s.error||""},el("a",{href:s.home,target:"_blank",rel:"noopener noreferrer"},s.name),
+    el("span",{className:s.status==="ok"?"":"bad"},s.status==="ok"?`${s.total}건 중 ${s.kept}건`:s.status==="blocked"?"자동 수집 불허":"수집 실패"))));
+  render();
+}
+for(const i of["q","co","emp","sort"])$(i).addEventListener("input",render);
+fetch("data/jobs.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;setup()})
+  .catch(()=>{setup();$("updated").textContent="공고 데이터를 불러오지 못했습니다. 파일을 직접 열었다면 README의 실행 방법으로 여세요."});
+</script>
+</body>
+</html>

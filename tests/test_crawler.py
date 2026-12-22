@@ -1,0 +1,95 @@
+import unittest
+from unittest.mock import patch
+
+from crawler import sources
+from crawler.__main__ import norm_date
+from crawler.filters import evaluate
+from crawler.http import parse_robots, robots_allows
+
+
+def st(title, exp="", emp="", text="", jobs=()):
+    r = evaluate({"title": title, "exp": exp, "emp": emp, "text": text, "jobs": list(jobs)})
+    return r and r["status"]
+
+
+class Filters(unittest.TestCase):
+    def test_cases(self):
+        for want, *a in [
+            ("match", "서비스 기획자 채용", "신입"),
+            ("match", "콘텐츠 마케터", "경력무관"),
+            ("match", "퍼포먼스 마케터", "신입/경력"),
+            ("match", "커머스 서비스 기획 (3년 이상)", "경력", "계약직"),      # 계약직은 경력 요건과 무관하게 포함
+            ("match", "마케팅 인턴 (채용연계형)"),
+            ("match", "PM Intern", "", "", "3개월 근무 후 정규직 전환 기회"),
+            (None, "마케팅 체험형 인턴", "신입"),
+            (None, "AI 서비스 기획 인턴 (체험형)"),
+            (None, "서비스 기획 인턴", "", "", "본 인턴십은 정규직으로 전환되지 않습니다"),
+            ("check", "서비스 기획 인턴"),
+            (None, "Product Manager", "경력"),
+            (None, "브랜드 마케터", "", "", "마케팅 경력 5년 이상이신 분"),
+            ("check", "브랜드 마케터", "", "", "10년 이상 사랑받은 서비스"),
+            ("match", "AI 서비스 기획자", "경력 5년 이상"),
+            ("match", "생성형 AI 콘텐츠 에디터", "경력"),
+            ("match", "AI 데이터 라벨링 운영 담당", "경력"),
+            (None, "AI Engineer", "신입"),
+            (None, "백엔드 개발자", "신입"),
+            (None, "프로덕트 디자이너", "신입"),
+            (None, "재무 기획", "신입"),
+            (None, "AI 영업 담당", "신입"),
+            (None, "Email 담당 총무", "신입"),
+            ("match", "데이터 인사이트 콘텐츠 기획", "신입"),
+            ("match", "사업개발 매니저", "NEWCOMER"),
+            (None, "사업개발 매니저", "EXPERIENCED 3년 이상"),
+            ("match", "2027 신입사원 모집", "신입", "", "", ["Planning"]),
+            (None, "마케터", "", "정규직", "총 경력 3-7년의 마케팅 실무 경험"),
+            (None, "프로덕트 매니저", "", "", "2~5년의 관련 경력"),
+            ("check", "커머스마케팅", "", "어시스턴트"),
+            ("match", "AI 콘텐츠 디자이너", "경력"),
+            ("match", "AI 사업개발 및 세일즈", "경력"),
+            (None, "Global B2B Account Manager", "", "계약직", "", ["Business Development"]),
+            ("check", "International Marketing Manager"),                     # intern 오탐 방지
+        ]:
+            with self.subTest(a):
+                self.assertEqual(st(*a), want)
+
+
+class Robots(unittest.TestCase):
+    def test_rules(self):
+        r = parse_robots("User-agent: Googlebot\nDisallow: /\n\nUser-agent: *\nAllow: /\nDisallow: /w1/\nDisallow: /o/*/apply\nDisallow: /career/jobs?*")
+        self.assertFalse(robots_allows(r, "/w1/recruits?page=0"))
+        self.assertFalse(robots_allows(r, "/o/12/apply"))
+        self.assertFalse(robots_allows(r, "/career/jobs?x=1"))
+        self.assertTrue(robots_allows(r, "/career/jobs"))
+        self.assertTrue(robots_allows([], "/x"))
+
+    def test_quoted_robots(self):
+        r = parse_robots(r'"User-agent: *\nAllow: /\nDisallow: sign-in/**\nDisallow: /w1/**\n"')
+        self.assertFalse(robots_allows(r, "/w1/recruits?page=0"))
+        self.assertTrue(robots_allows(r, "/recruitment/1/detail"))
+        self.assertFalse(robots_allows(parse_robots("\ufeffUser-agent: *\nDisallow: /a"), "/a"))
+
+
+class Adapters(unittest.TestCase):
+    def test_greeting(self):
+        page = ('<script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{"dehydratedState":{"queries":['
+                '{"queryKey":["openings"],"state":{"data":[{"openingId":7,"title":"서비스 기획자","deploy":true,"dueDate":null,'
+                '"openingJobPosition":{"openingJobPositions":[{"workspaceJob":{"job":"기획"},'
+                '"jobPositionCareer":{"careerType":"NOT_MATTER"}}]}}]}}]}}}}</script>')
+        with patch.object(sources, "get", return_value=page):
+            row = sources.greeting({"home": "https://a.example/ko/home"})[0]
+        self.assertEqual(row["url"], "https://a.example/ko/o/7")
+        self.assertEqual(evaluate(row)["status"], "match")
+
+    def test_changed_format_is_error_not_zero(self):
+        with patch.object(sources, "get_json", return_value={"oops": 1}), self.assertRaises(ValueError):
+            sources.naver({})
+
+    def test_dates(self):
+        self.assertEqual(norm_date("2026.12.31 23:59"), "2026-12-31")
+        self.assertEqual(norm_date("20261231"), "2026-12-31")
+        self.assertEqual(norm_date("2026-12-31T15:00:00Z"), "2027-01-01")
+        self.assertIsNone(norm_date("2999-12-31"))
+
+
+if __name__ == "__main__":
+    unittest.main()
