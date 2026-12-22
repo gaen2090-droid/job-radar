@@ -47,6 +47,14 @@ class Filters(unittest.TestCase):
             ("match", "AI 콘텐츠 디자이너", "경력"),
             ("match", "AI 사업개발 및 세일즈", "경력"),
             (None, "Global B2B Account Manager", "", "계약직", "", ["Business Development"]),
+            (None, "광고 영업 담당자", "무관", "계약직", "", ["마케팅"]),
+            ("match", "Sales Marketing Internship (정규직 전환형)", "무관"),
+            (None, "Childcare Teacher(커뮤니티 어린이집 교사)", "", "계약직"),
+            (None, "In-house Lawyer", "", "", "", ["Marketing"]),
+            (None, "인재풀 등록 - Marketing", "무관"),
+            (None, "Sr. Strategy Manager", "NOT_MATTER"),
+            ("check", "[어시스턴트] 틴즈 & 시니어 유저 그로스 지원", "신입"),
+            (None, "AI 서비스 개발", "경력"),
             ("check", "International Marketing Manager"),                     # intern 오탐 방지
         ]:
             with self.subTest(a):

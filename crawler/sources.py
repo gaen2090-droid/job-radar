@@ -131,7 +131,7 @@ def daangn(c):
                     "url": "https://careers.daangn.com" + href.group(1),
                     "company": "당근페이" if "pay" in attr.get("corporate", "").lower() else "당근",
                     "jobs": [s.replace("-", " ") for s in attr.get("department-slugs", "").split()],
-                    "emp": etype.replace("-", " ").replace("_", " "), "text": strip_html(body)})
+                    "emp": etype.replace("-", " ").replace("_", " ")})
     return out
 
 

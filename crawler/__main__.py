@@ -67,6 +67,8 @@ def crawl(c, cache, today):
         deadline = norm_date(raw.get("deadline"))
         if not raw["title"] or (deadline and deadline < today):
             continue
+        if re.search(r"일본|japan|tokyo|도쿄|singapore|싱가포르|taiwan|대만|미국|베트남", raw.get("location") or "", re.I):
+            continue  # 해외 근무
         key = f"{c['id']}:{raw['id']}"
         enrich(raw, cache, key, budget)
         res = evaluate(raw, c.get("ai_company", False))
@@ -131,8 +133,10 @@ def main():
     # 계열사 공고가 그룹 사이트와 자회사 사이트에 함께 올라오면 하나만 남긴다
     unique = {}
     for j in jobs:
-        title = re.sub(r"\[[^\]]*\]|\([^)]*계약[^)]*\)", "", j["title"])
-        unique.setdefault(re.sub(r"[\W_]+", "", f"{j['company']}{title}").lower(), j)
+        title = re.sub(r"\[[^\]]*\]|\([^)]*계약[^)]*\)", "", j["title"]).replace(j["company"], "")
+        k = re.sub(r"[\W_]+", "", f"{j['company']}{title}").lower()
+        if k not in unique or (unique[k]["exp"] is None and j["exp"]):  # 경력 정보가 있는 쪽을 남긴다
+            unique[k] = j
     jobs = list(unique.values())
 
     for j in jobs:

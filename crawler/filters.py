@@ -29,6 +29,11 @@ PM = rx(
 MARKETING = rx(r"마케팅|마케터|marketing|marketer|그로스|growth|퍼포먼스|브랜딩|브랜드\s*(?:매니저|기획|전략|담당)"
                r"|brand\s*manager|홍보|광고|인플루언서|라이브\s*(?:커머스|운영)|커뮤니케이션|communications|카피라이터|프로모션|소셜\s*미디어|" + word("crm|pr|sns|seo|aso"))
 CONTENT = rx(r"콘텐츠|컨텐츠|content|에디터|editor|ux\s*라이[터팅]|ux\s*writ|영상\s*(?:기획|제작)|크리에이터|웹툰|커뮤니티|큐레이[터션]")
+# 회사가 붙인 직군이 마케팅·사업이어도 제목이 이렇면 제외 (마케팅·사업개발·PM이 함께 적힌 경우는 예외)
+OTHER_JOB = rx(r"영업|세일즈|sales|교사|teacher|변호사|lawyer|counsel|컴플라이언스|compliance|준법|audit|프런트|식음료|재고"
+               r"|서비스\s*개발\s*$|" + word("hrd|amd"))
+POOL = rx(r"인재\s*(?:풀|pool)|talent\s*pool")
+SENIOR = rx(r"시니어(?!\s*(?:유저|사용자|고객|[/·&]))|팀장|책임자|director|team\s*leader|" + word("senior|sr|head"))
 BIZ_STRONG = rx(r"사업\s*(?:기획|개발)|전략\s*기획|business\s*development")
 BIZ = rx(r"사업\s*(?:기획|개발|전략|운영|담당)|전략\s*기획|비즈니스|business|(?:서비스|상품|제휴|플랫폼|게임)\s*(?:전략|운영|제휴)"
          r"|제휴|strategy|신사업|" + word("pmo|bd"))
@@ -62,6 +67,11 @@ def _role(text):
 
 def classify_role(title, jobs=()):
     """제목 우선, 제목만으로 모르면 회사가 붙인 직군·직무 값으로 판단."""
+    if POOL.search(title):
+        return None
+    if OTHER_JOB.search(title) and not (re.search(r"마케팅|마케터|marketing|marketer", title, re.I)
+                                        or BIZ_STRONG.search(title) or PM.search(title)):
+        return None
     if re.search(r"프롬프트|prompt", title, re.I):
         return "ai"
     if AI.search(title) and CONTENT.search(title) and re.search(r"디자이너|designer", title, re.I):
@@ -86,6 +96,8 @@ YEARS = rx(r"(\d{1,2})\s*년?\s*[~\-–]\s*\d{1,2}\s*년|(\d{1,2})\s*년\s*(?:�
 
 def classify_exp(structured="", title="", text=""):
     """('new'|'any'|'career'|None, 최소연차|None)"""
+    if SENIOR.search(title or "") and "신입" not in title:  # 직급이 제목에 있으면 '무관' 표기보다 우선
+        return "career", _years(title) or _years(structured or "")
     for src in (structured or "", title or ""):
         years = _years(src)
         if re.search(r"무관|not_?\s*matter|irrelevant|any\s*experience", src, re.I):
@@ -133,7 +145,7 @@ def classify_emp(structured="", title="", text=""):
         return "intern"
     if CONTRACT.search(head) or re.search(r"(?:고용|근무|채용)\s*형태\s*[:：\-]?\s*.{0,10}계약직", text):
         return "contract"
-    if re.search(r"어시스턴트", structured or ""):
+    if "어시스턴트" in (structured or "") or re.search(r"\[(?:어시스턴트|assistant)\]", title or "", re.I):
         return "assistant"
     if PART.search(head):
         return "part"
