@@ -37,7 +37,7 @@ python -m crawler --only naver,kakao       # 일부 회사만 수집
 {"id": "example", "name": "회사명", "type": "greeting", "home": "https://example.career.greetinghr.com/ko/home"}
 ```
 
-`greenhouse`(board 필요), `ninehire`, `recruiter` 방식도 지원한다.
+`greenhouse`(board 필요), `ninehire`, `recruiter`, `workday` 방식도 지원한다.
 AI가 주력인 회사는 `"ai_company": true`를 넣으면 비개발 직무를 경력까지 모두 포함한다.
 
 ## 수집 원칙

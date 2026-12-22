@@ -8,6 +8,7 @@ import json
 import re
 from urllib.parse import urlsplit
 
+from .filters import classify_role
 from .http import get, get_json
 
 
@@ -235,6 +236,21 @@ def banksalad(c):
             for g in need(d, "jobs") for r in g.get("data") or []]
 
 
+def bucketplace(c):
+    d = get_json("https://www.bucketplace.com/page-data/careers/page-data.json")
+    out = []
+    for n in need(d["result"]["data"]["position"], "nodes"):
+        r = n["frontmatter"]
+        if r.get("isPool") or not re.search(r"korea|seoul|한국|서울", r.get("region") or "Korea", re.I):
+            continue
+        slug = r.get("slug") or ""
+        date = re.search(r"/(\d{4}-\d{2}-\d{2})-", slug)
+        out.append({"id": (r.get("recruitUrl") or slug).rstrip("/").split("/")[-1], "title": r.get("name"),
+                    "url": r.get("recruitUrl") or "https://www.bucketplace.com" + slug, "jobs": [r.get("teamName")],
+                    "emp": r.get("hiringType"), "location": r.get("region"), "posted": date and date.group(1)})
+    return out
+
+
 def channeltalk(c):
     return [_lever(r) for r in need(next_data(get("https://channel.io/kr/careers")), "jobs")
             if (r.get("country") or "KR") == "KR"]
@@ -323,6 +339,32 @@ def ninehire(c):
     return out
 
 
+def workday(c):
+    """Workday: 목록에 경력·고용형태가 없어 직무가 맞는 공고만 상세를 읽는다."""
+    u = urlsplit(c["home"])
+    site = u.path.rstrip("/").split("/")[-1]
+    api = f"https://{u.netloc}/wday/cxs/{u.netloc.split('.')[0]}/{site}"
+    rows, total = [], None
+    while total is None or len(rows) < total:
+        d = get_json(api + "/jobs", body={"appliedFacets": {}, "limit": 20, "offset": len(rows), "searchText": ""})
+        batch = need(d, "jobPostings")
+        total = total if total is not None else int(d.get("total") or 0)
+        rows += batch
+        if not batch:
+            break
+    out = []
+    for r in rows:
+        if not r.get("title") or not r.get("externalPath"):
+            continue
+        info = {}
+        if classify_role(r["title"]):
+            info = get_json(api + r["externalPath"]).get("jobPostingInfo") or {}
+        out.append({"id": r["externalPath"].rsplit("_", 1)[-1], "title": r["title"], "url": c["home"].rstrip("/") + r["externalPath"],
+                    "jobs": [], "emp": info.get("timeType"), "location": r.get("locationsText"), "posted": info.get("startDate"),
+                    "deadline": info.get("endDate"), "text": strip_html(info.get("jobDescription"))})
+    return out
+
+
 def recruiter(c):
     host = urlsplit(c["home"]).netloc
     out, page = [], 1
@@ -347,4 +389,4 @@ def recruiter(c):
 
 
 ADAPTERS = {f.__name__: f for f in (naver, kakao, line, toss, daangn, woowahan, kakaobank, nhn, kt, socar, imweb,
-                                    banksalad, channeltalk, greenhouse, greeting, ninehire, recruiter)}
+                                    banksalad, bucketplace, channeltalk, workday, greenhouse, greeting, ninehire, recruiter)}

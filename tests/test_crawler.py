@@ -88,6 +88,18 @@ class Adapters(unittest.TestCase):
         self.assertEqual(row["url"], "https://a.example/ko/o/7")
         self.assertEqual(evaluate(row)["status"], "match")
 
+    def test_workday(self):
+        def fake(url, **kw):
+            if url.endswith("/jobs"):
+                n = kw["body"]["offset"]
+                return {"total": 0 if n else 21, "jobPostings": [
+                    {"title": "서비스 기획자", "externalPath": f"/job/Seoul/x_R{i}"} for i in range(n, min(n + 20, 21))]}
+            return {"jobPostingInfo": {"startDate": "2026-12-01", "jobDescription": "<p>신입 지원 가능</p>"}}
+        with patch.object(sources, "get_json", side_effect=fake):
+            rows = sources.workday({"home": "https://a.wd1.myworkdayjobs.com/ko-KR/Ext"})
+        self.assertEqual((len(rows), rows[0]["id"], rows[0]["posted"]), (21, "R0", "2026-12-01"))
+        self.assertEqual(evaluate(rows[0])["status"], "match")
+
     def test_changed_format_is_error_not_zero(self):
         with patch.object(sources, "get_json", return_value={"oops": 1}), self.assertRaises(ValueError):
             sources.naver({})
