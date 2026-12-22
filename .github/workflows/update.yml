@@ -1,8 +1,8 @@
 name: 채용공고 업데이트
 on:
   schedule:
-    - cron: "17 23 * * *"  # 매일 08:17 (한국 시간)
-    - cron: "17 8 * * *"   # 매일 17:17
+    # 한국 시간 10시, 13시, 15시, 18시에 맞춰 7분 전에 시작 (정각은 GitHub가 붐벼 지연되기 쉽다)
+    - cron: "53 0,3,5,8 * * *"
   workflow_dispatch:
   push:
     branches: [main]

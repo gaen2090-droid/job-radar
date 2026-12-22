@@ -14,7 +14,7 @@ python -m crawler --only naver,kakao       # 일부 회사만 수집
 
 1. GitHub 저장소에 올린다. (무료 계정은 공개 저장소여야 Pages를 쓸 수 있다)
 2. Settings → Pages → Source를 **GitHub Actions**로 바꾼다.
-3. Actions → "채용공고 업데이트" → Run workflow. 이후 매일 08:17, 17:17에 자동 실행된다.
+3. Actions → "채용공고 업데이트" → Run workflow. 이후 매일 10시, 13시, 15시, 18시에 맞춰 자동 실행된다.
 
 ## 선별 규칙 (`crawler/filters.py`)
 
