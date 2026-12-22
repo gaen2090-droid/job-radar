@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:06+09:00",
+ "updated": "2026-12-23T03:07+09:00",
  "jobs": [
   {
    "id": "kt:274051",
@@ -2554,11 +2554,10 @@
    "id": "kakao",
    "name": "카카오 계열",
    "home": "https://careers.kakao.com/jobs",
-   "status": "error",
+   "status": "ok",
    "last_ok": "2026-12-23",
-   "error": "<urlopen error timed out>",
-   "total": 0,
-   "kept": 0
+   "total": 95,
+   "kept": 14
   },
   {
    "id": "line",
