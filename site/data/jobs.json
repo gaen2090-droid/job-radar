@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:00+09:00",
+ "updated": "2026-12-23T03:04+09:00",
  "jobs": [
   {
    "id": "kt:274051",
@@ -320,6 +320,24 @@
    "ai": false,
    "exp": "career",
    "years": 2,
+   "emp": "contract",
+   "status": "match",
+   "why": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "bucketplace:249043",
+   "source": "bucketplace",
+   "company": "버킷플레이스(오늘의집)",
+   "title": "CRM Marketing Operator (계약직)",
+   "url": "https://bucketplace.career.greetinghr.com/ko/o/249043",
+   "location": "Seoul, South Korea",
+   "deadline": null,
+   "posted": "2026-12-18",
+   "role": "marketing",
+   "ai": false,
+   "exp": null,
+   "years": null,
    "emp": "contract",
    "status": "match",
    "why": "",
@@ -1010,6 +1028,24 @@
    "first_seen": "2026-12-23"
   },
   {
+   "id": "bucketplace:246261",
+   "source": "bucketplace",
+   "company": "버킷플레이스(오늘의집)",
+   "title": "서비스 운영 매니저 (계약직)",
+   "url": "https://bucketplace.career.greetinghr.com/ko/o/246261",
+   "location": "Seoul, South Korea",
+   "deadline": null,
+   "posted": "2026-11-26",
+   "role": "biz",
+   "ai": false,
+   "exp": "career",
+   "years": 1,
+   "emp": "contract",
+   "status": "match",
+   "why": "",
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "lezhin:246206",
    "source": "lezhin",
    "company": "키다리스튜디오·레진",
@@ -1058,6 +1094,24 @@
    "ai": false,
    "exp": "new",
    "years": null,
+   "emp": "contract",
+   "status": "match",
+   "why": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "bucketplace:245911",
+   "source": "bucketplace",
+   "company": "버킷플레이스(오늘의집)",
+   "title": "커머스 콘텐츠 운영 담당자 (바이너리샵, ONLY) (계약직)",
+   "url": "https://bucketplace.career.greetinghr.com/ko/o/245911",
+   "location": "Seoul, South Korea",
+   "deadline": null,
+   "posted": "2026-11-24",
+   "role": "content",
+   "ai": false,
+   "exp": "career",
+   "years": 1,
    "emp": "contract",
    "status": "match",
    "why": "",
@@ -1550,6 +1604,24 @@
    "first_seen": "2026-12-23"
   },
   {
+   "id": "bucketplace:240920",
+   "source": "bucketplace",
+   "company": "버킷플레이스(오늘의집)",
+   "title": "캠페인 & 프로모션 마케터 (계약직)",
+   "url": "https://bucketplace.career.greetinghr.com/ko/o/240920",
+   "location": "Seoul, South Korea",
+   "deadline": null,
+   "posted": "2026-10-19",
+   "role": "marketing",
+   "ai": false,
+   "exp": "career",
+   "years": 1,
+   "emp": "contract",
+   "status": "match",
+   "why": "",
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "kurly:240024",
    "source": "kurly",
    "company": "컬리",
@@ -1995,6 +2067,24 @@
    "exp": "any",
    "years": null,
    "emp": "regular",
+   "status": "match",
+   "why": "",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "bucketplace:228650",
+   "source": "bucketplace",
+   "company": "버킷플레이스(오늘의집)",
+   "title": "광고 운영 담당자 (계약직)",
+   "url": "https://bucketplace.career.greetinghr.com/ko/o/228650",
+   "location": "Seoul, South Korea",
+   "deadline": null,
+   "posted": "2026-07-20",
+   "role": "marketing",
+   "ai": false,
+   "exp": "any",
+   "years": null,
+   "emp": "contract",
    "status": "match",
    "why": "",
    "first_seen": "2026-12-23"
@@ -2653,10 +2743,10 @@
   {
    "id": "yanolja",
    "name": "야놀자",
-   "home": "https://careers.yanolja.co/ko/home",
+   "home": "https://yanolja.wd102.myworkdayjobs.com/ko-KR/External_Yanolja",
    "status": "ok",
    "last_ok": "2026-12-23",
-   "total": 0,
+   "total": 3,
    "kept": 0
   },
   {
@@ -2758,6 +2848,15 @@
    "last_ok": "2026-12-23",
    "total": 8,
    "kept": 3
+  },
+  {
+   "id": "bucketplace",
+   "name": "버킷플레이스(오늘의집)",
+   "home": "https://www.bucketplace.com/careers/",
+   "status": "ok",
+   "last_ok": "2026-12-23",
+   "total": 60,
+   "kept": 5
   },
   {
    "id": "socar",
