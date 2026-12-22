@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:04+09:00",
+ "updated": "2026-12-23T03:06+09:00",
  "jobs": [
   {
    "id": "kt:274051",
@@ -56,24 +56,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "channeltalk:8acdddc1-1475-4a2e-be4c-56c538d5d511",
-   "source": "channeltalk",
-   "company": "채널톡",
-   "title": "AI-BPO AX Business Operation, Senior",
-   "url": "https://jobs.lever.co/zoyi/8acdddc1-1475-4a2e-be4c-56c538d5d511",
-   "location": "Gangnam District, Seoul",
-   "deadline": null,
-   "posted": null,
-   "role": "biz",
-   "ai": true,
-   "exp": "career",
-   "years": null,
-   "emp": "regular",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "channeltalk:4eb2955d-1b04-4a1e-9f2f-5bd012eb20ca",
    "source": "channeltalk",
    "company": "채널톡",
@@ -87,24 +69,6 @@
    "exp": "any",
    "years": null,
    "emp": "intern_convert",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "channeltalk:3a473ed1-82be-4c99-971c-0c035ac15db8",
-   "source": "channeltalk",
-   "company": "채널톡",
-   "title": "AI-BPO Unit Leader",
-   "url": "https://jobs.lever.co/zoyi/3a473ed1-82be-4c99-971c-0c035ac15db8",
-   "location": "Seoul",
-   "deadline": null,
-   "posted": null,
-   "role": "biz",
-   "ai": true,
-   "exp": "career",
-   "years": 10,
-   "emp": "regular",
    "status": "match",
    "why": "",
    "first_seen": "2026-12-23"
@@ -848,24 +812,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "lezhin:246614",
-   "source": "lezhin",
-   "company": "키다리스튜디오·레진",
-   "title": "AI 캐릭터 채팅 플랫폼 운영 리더 (7년 이상)",
-   "url": "https://kstd-lezhin.career.greetinghr.com/ko/o/246614",
-   "location": "",
-   "deadline": null,
-   "posted": "2026-11-30",
-   "role": "biz",
-   "ai": true,
-   "exp": "career",
-   "years": 7,
-   "emp": "regular",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "kakao:S-4799",
    "source": "kakao",
    "company": "카카오모빌리티",
@@ -986,24 +932,6 @@
    "ai": true,
    "exp": "career",
    "years": 1,
-   "emp": "regular",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "coupang:8412994",
-   "source": "coupang",
-   "company": "쿠팡",
-   "title": "[쿠팡] AI Agent Development & Validation PM",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8412994",
-   "location": "Seoul, South Korea",
-   "deadline": null,
-   "posted": "2026-11-26",
-   "role": "pm",
-   "ai": true,
-   "exp": "career",
-   "years": 10,
    "emp": "regular",
    "status": "match",
    "why": "",
@@ -1293,24 +1221,6 @@
    "exp": "career",
    "years": 2,
    "emp": "regular",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "coupang:8382219",
-   "source": "coupang",
-   "company": "쿠팡",
-   "title": "[쿠팡] Senior Program Manager (Business Operations & Data Analytics_계약직)",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8382219",
-   "location": "Seoul, South Korea",
-   "deadline": null,
-   "posted": "2026-11-12",
-   "role": "pm",
-   "ai": false,
-   "exp": "career",
-   "years": null,
-   "emp": "contract",
    "status": "match",
    "why": "",
    "first_seen": "2026-12-23"
@@ -1820,24 +1730,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "line:3103",
-   "source": "line",
-   "company": "LINE Plus",
-   "title": "AI SaaS Sales & Business Development Manager",
-   "url": "https://careers.linecorp.com/ko/jobs/3103",
-   "location": "Bundang",
-   "deadline": null,
-   "posted": "2026-09-02",
-   "role": "biz",
-   "ai": true,
-   "exp": "career",
-   "years": 10,
-   "emp": "regular",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "upstage:235249",
    "source": "upstage",
    "company": "업스테이지",
@@ -1958,24 +1850,6 @@
    "ai": false,
    "exp": "any",
    "years": null,
-   "emp": "regular",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "upstage:232193",
-   "source": "upstage",
-   "company": "업스테이지",
-   "title": "PR Manager - CPR",
-   "url": "https://careers.upstage.ai/ko/o/232193",
-   "location": "",
-   "deadline": null,
-   "posted": "2026-08-06",
-   "role": "marketing",
-   "ai": true,
-   "exp": "career",
-   "years": 10,
    "emp": "regular",
    "status": "match",
    "why": "",
@@ -2680,10 +2554,11 @@
    "id": "kakao",
    "name": "카카오 계열",
    "home": "https://careers.kakao.com/jobs",
-   "status": "ok",
+   "status": "error",
    "last_ok": "2026-12-23",
-   "total": 95,
-   "kept": 14
+   "error": "<urlopen error timed out>",
+   "total": 0,
+   "kept": 0
   },
   {
    "id": "line",
@@ -2692,7 +2567,7 @@
    "status": "ok",
    "last_ok": "2026-12-23",
    "total": 23,
-   "kept": 3
+   "kept": 2
   },
   {
    "id": "coupang",
@@ -2701,7 +2576,7 @@
    "status": "ok",
    "last_ok": "2026-12-23",
    "total": 356,
-   "kept": 13
+   "kept": 11
   },
   {
    "id": "woowahan",
@@ -2874,7 +2749,7 @@
    "status": "ok",
    "last_ok": "2026-12-23",
    "total": 51,
-   "kept": 20
+   "kept": 19
   },
   {
    "id": "hancom",
@@ -2938,7 +2813,7 @@
    "status": "ok",
    "last_ok": "2026-12-23",
    "total": 41,
-   "kept": 16
+   "kept": 15
   },
   {
    "id": "fastfive",
@@ -2986,7 +2861,7 @@
    "status": "ok",
    "last_ok": "2026-12-23",
    "total": 51,
-   "kept": 3
+   "kept": 1
   },
   {
    "id": "imweb",
