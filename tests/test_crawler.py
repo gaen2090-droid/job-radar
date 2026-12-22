@@ -55,6 +55,14 @@ class Filters(unittest.TestCase):
             (None, "Sr. Strategy Manager", "NOT_MATTER"),
             ("check", "[어시스턴트] 틴즈 & 시니어 유저 그로스 지원", "신입"),
             (None, "AI 서비스 개발", "경력"),
+            (None, "AI 플랫폼 운영 리더", "경력"),
+            (None, "AI-BPO Unit Leader", "", "계약직"),
+            (None, "Head of AI Product Manager", "경력"),
+            (None, "AI 서비스 기획 팀장", "경력"),
+            (None, "AI Product Manager", "경력 10년 이상"),
+            ("match", "AI Product Manager", "경력 5년 이상"),
+            ("match", "성장 마케터 (Lead Generation)", "신입"),
+            ("match", "현장 마케팅 시장 조사", "신입"),
             ("check", "International Marketing Manager"),                     # intern 오탐 방지
         ]:
             with self.subTest(a):

@@ -33,7 +33,9 @@ CONTENT = rx(r"콘텐츠|컨텐츠|content|에디터|editor|ux\s*라이[터팅]|
 OTHER_JOB = rx(r"영업|세일즈|sales|교사|teacher|변호사|lawyer|counsel|컴플라이언스|compliance|준법|audit|프런트|식음료|재고"
                r"|서비스\s*개발\s*$|" + word("hrd|amd"))
 POOL = rx(r"인재\s*(?:풀|pool)|talent\s*pool")
-SENIOR = rx(r"시니어(?!\s*(?:유저|사용자|고객|[/·&]))|팀장|책임자|director|team\s*leader|" + word("senior|sr|head"))
+SENIOR = rx(r"시니어(?!\s*(?:유저|사용자|고객|[/·&]))|[팀파트실본부센터]장(?=$|[\s,()\[\]/_-])|책임자|임원|리더|리드(?!\s*(?:제너|젠|미))|디렉터"
+            r"|" + word(r"senior|sr|head|director|leader|lead(?!\s*gen)|chief|principal|vp|c[emotfp]o"))
+MAX_YEARS = 7  # 이 연차 이상을 요구하면 AI 직무나 계약직이어도 제외 (주니어 기준)
 BIZ_STRONG = rx(r"사업\s*(?:기획|개발)|전략\s*기획|business\s*development")
 BIZ = rx(r"사업\s*(?:기획|개발|전략|운영|담당)|전략\s*기획|비즈니스|business|(?:서비스|상품|제휴|플랫폼|게임)\s*(?:전략|운영|제휴)"
          r"|제휴|strategy|신사업|" + word("pmo|bd"))
@@ -163,6 +165,8 @@ def evaluate(raw, ai_company=False):
     emp = classify_emp(raw.get("emp"), title, text)
     out = {"role": role, "ai": ai, "exp": exp, "years": years, "emp": emp}
 
+    if SENIOR.search(title) or (years or 0) >= MAX_YEARS:
+        return None
     if emp in ("intern_trial", "part"):
         return None
     if emp == "intern":
