@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:10+09:00",
+ "updated": "2026-12-23T15:40+09:00",
  "jobs": [
   {
    "id": "kt:274051",
@@ -51,24 +51,6 @@
    "exp": null,
    "years": null,
    "emp": "contract",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "channeltalk:4eb2955d-1b04-4a1e-9f2f-5bd012eb20ca",
-   "source": "channeltalk",
-   "company": "채널톡",
-   "title": "Technical Program Manager (TPM)",
-   "url": "https://jobs.lever.co/zoyi/4eb2955d-1b04-4a1e-9f2f-5bd012eb20ca",
-   "location": "Gangnam District, Seoul",
-   "deadline": null,
-   "posted": null,
-   "role": "pm",
-   "ai": false,
-   "exp": "any",
-   "years": null,
-   "emp": "intern_convert",
    "status": "match",
    "why": "",
    "first_seen": "2026-12-23"
@@ -1082,6 +1064,24 @@
    "first_seen": "2026-12-23"
   },
   {
+   "id": "toss:8209044003",
+   "source": "toss",
+   "company": "토스증권",
+   "title": "IT Planning Manager",
+   "url": "https://toss.im/career/job-detail?gh_jid=8209044003",
+   "location": "Seoul",
+   "deadline": null,
+   "posted": "2026-11-19",
+   "role": "pm",
+   "ai": false,
+   "exp": null,
+   "years": null,
+   "emp": "regular",
+   "status": "check",
+   "why": "경력 요건이 공고에 표시되지 않음",
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "toss:8207974003",
    "source": "toss",
    "company": "토스증권",
@@ -1424,42 +1424,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "coupang:8317376",
-   "source": "coupang",
-   "company": "쿠팡",
-   "title": "Product Manager (1 year Contract)",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8317376",
-   "location": "Seoul, South Korea",
-   "deadline": null,
-   "posted": "2026-10-25",
-   "role": "pm",
-   "ai": false,
-   "exp": null,
-   "years": null,
-   "emp": "contract",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "toss:8042416003",
-   "source": "toss",
-   "company": "토스뱅크",
-   "title": "IT Governance Manager",
-   "url": "https://toss.im/career/job-detail?gh_jid=8042416003",
-   "location": "Seoul",
-   "deadline": "2026-12-27",
-   "posted": "2026-10-23",
-   "role": "pm",
-   "ai": false,
-   "exp": null,
-   "years": null,
-   "emp": "regular",
-   "status": "check",
-   "why": "경력 요건이 공고에 표시되지 않음",
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "line:3128",
    "source": "line",
    "company": "LINE Pay Plus",
@@ -1595,42 +1559,6 @@
    "deadline": null,
    "posted": "2026-09-27",
    "role": "biz",
-   "ai": false,
-   "exp": null,
-   "years": null,
-   "emp": "regular",
-   "status": "check",
-   "why": "경력 요건이 공고에 표시되지 않음",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "toss:7998166003",
-   "source": "toss",
-   "company": "토스증권",
-   "title": "Technical Program Manager (AI)",
-   "url": "https://toss.im/career/job-detail?gh_jid=7998166003",
-   "location": "Seoul",
-   "deadline": null,
-   "posted": "2026-09-17",
-   "role": "pm",
-   "ai": true,
-   "exp": "career",
-   "years": 5,
-   "emp": "regular",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "toss:7996948003",
-   "source": "toss",
-   "company": "토스증권",
-   "title": "IT Planning Manager",
-   "url": "https://toss.im/career/job-detail?gh_jid=7996948003",
-   "location": "Seoul",
-   "deadline": null,
-   "posted": "2026-09-16",
-   "role": "pm",
    "ai": false,
    "exp": null,
    "years": null,
@@ -2306,6 +2234,24 @@
    "first_seen": "2026-12-23"
   },
   {
+   "id": "toss:7531919003",
+   "source": "toss",
+   "company": "토스뱅크",
+   "title": "IT Governance Manager",
+   "url": "https://toss.im/career/job-detail?gh_jid=7531919003",
+   "location": "Seoul",
+   "deadline": "2026-12-27",
+   "posted": "2025-11-18",
+   "role": "pm",
+   "ai": false,
+   "exp": null,
+   "years": null,
+   "emp": "regular",
+   "status": "check",
+   "why": "경력 요건이 공고에 표시되지 않음",
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "toss:7340738003",
    "source": "toss",
    "company": "토스",
@@ -2547,7 +2493,7 @@
    "home": "https://recruit.navercorp.com/rcrt/list.do",
    "status": "ok",
    "last_ok": "2026-12-23",
-   "total": 24,
+   "total": 25,
    "kept": 9
   },
   {
@@ -2556,7 +2502,7 @@
    "home": "https://careers.kakao.com/jobs",
    "status": "ok",
    "last_ok": "2026-12-23",
-   "total": 95,
+   "total": 96,
    "kept": 14
   },
   {
@@ -2565,7 +2511,7 @@
    "home": "https://careers.linecorp.com/ko/jobs",
    "status": "ok",
    "last_ok": "2026-12-23",
-   "total": 23,
+   "total": 24,
    "kept": 2
   },
   {
@@ -2574,8 +2520,8 @@
    "home": "https://www.coupang.jobs/kr/",
    "status": "ok",
    "last_ok": "2026-12-23",
-   "total": 356,
-   "kept": 11
+   "total": 352,
+   "kept": 10
   },
   {
    "id": "woowahan",
@@ -2593,7 +2539,7 @@
    "home": "https://careers.daangn.com/jobs/",
    "status": "ok",
    "last_ok": "2026-12-23",
-   "total": 49,
+   "total": 48,
    "kept": 2
   },
   {
@@ -2602,8 +2548,8 @@
    "home": "https://toss.im/career/jobs",
    "status": "ok",
    "last_ok": "2026-12-23",
-   "total": 446,
-   "kept": 41
+   "total": 443,
+   "kept": 40
   },
   {
    "id": "zigbang",
@@ -2684,7 +2630,7 @@
    "home": "https://www.musinsacareers.com/ko/home",
    "status": "ok",
    "last_ok": "2026-12-23",
-   "total": 99,
+   "total": 96,
    "kept": 1
   },
   {
@@ -2702,7 +2648,7 @@
    "home": "https://career.oliveyoung.com/ko/home",
    "status": "ok",
    "last_ok": "2026-12-23",
-   "total": 186,
+   "total": 187,
    "kept": 4
   },
   {
@@ -2859,8 +2805,8 @@
    "home": "https://channel.io/kr/careers",
    "status": "ok",
    "last_ok": "2026-12-23",
-   "total": 51,
-   "kept": 1
+   "total": 50,
+   "kept": 0
   },
   {
    "id": "imweb",
