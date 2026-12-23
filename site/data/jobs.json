@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:40+09:00",
+ "updated": "2026-12-24T01:03+09:00",
  "jobs": [
   {
    "id": "kt:274051",
@@ -18,6 +18,24 @@
    "status": "match",
    "why": "",
    "first_seen": "2026-12-23"
+  },
+  {
+   "id": "kakaopay:249527",
+   "source": "kakaopay",
+   "company": "카카오페이",
+   "title": "프로덕트 매니저 - AI 플랫폼",
+   "url": "https://kakaopay.career.greetinghr.com/ko/o/249527",
+   "location": "경기도 성남시 분당구 판교역로 166",
+   "deadline": null,
+   "posted": "2026-12-23",
+   "role": "pm",
+   "ai": true,
+   "exp": "career",
+   "years": 5,
+   "emp": "regular",
+   "status": "match",
+   "why": "",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "daangn:8231371003",
@@ -650,24 +668,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "naver:30005775",
-   "source": "naver",
-   "company": "NAVER CLOUD",
-   "title": "[NAVER CLOUD] AI Factory 사업개발 및 세일즈 (경력)",
-   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005775",
-   "location": "",
-   "deadline": "2026-12-23",
-   "posted": "2026-12-07",
-   "role": "biz",
-   "ai": true,
-   "exp": "career",
-   "years": null,
-   "emp": "regular",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "kakaopay:247651",
    "source": "kakaopay",
    "company": "카카오페이",
@@ -677,24 +677,6 @@
    "deadline": null,
    "posted": "2026-12-07",
    "role": "marketing",
-   "ai": false,
-   "exp": "new",
-   "years": null,
-   "emp": "assistant",
-   "status": "check",
-   "why": "단기 근무하는 어시스턴트 직군이라 근무 기간과 시간 확인 필요",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "kakaopay:247585",
-   "source": "kakaopay",
-   "company": "카카오페이",
-   "title": "[어시스턴트] 대출 서비스 운영 지원",
-   "url": "https://kakaopay.career.greetinghr.com/ko/o/247585",
-   "location": "경기도 성남시 분당구 판교역로 166",
-   "deadline": null,
-   "posted": "2026-12-07",
-   "role": "biz",
    "ai": false,
    "exp": "new",
    "years": null,
@@ -1064,24 +1046,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "toss:8209044003",
-   "source": "toss",
-   "company": "토스증권",
-   "title": "IT Planning Manager",
-   "url": "https://toss.im/career/job-detail?gh_jid=8209044003",
-   "location": "Seoul",
-   "deadline": null,
-   "posted": "2026-11-19",
-   "role": "pm",
-   "ai": false,
-   "exp": null,
-   "years": null,
-   "emp": "regular",
-   "status": "check",
-   "why": "경력 요건이 공고에 표시되지 않음",
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "toss:8207974003",
    "source": "toss",
    "company": "토스증권",
@@ -1424,6 +1388,24 @@
    "first_seen": "2026-12-23"
   },
   {
+   "id": "toss:8042416003",
+   "source": "toss",
+   "company": "토스뱅크",
+   "title": "IT Governance Manager",
+   "url": "https://toss.im/career/job-detail?gh_jid=8042416003",
+   "location": "Seoul",
+   "deadline": "2026-12-27",
+   "posted": "2026-10-23",
+   "role": "pm",
+   "ai": false,
+   "exp": null,
+   "years": null,
+   "emp": "regular",
+   "status": "check",
+   "why": "경력 요건이 공고에 표시되지 않음",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "line:3128",
    "source": "line",
    "company": "LINE Pay Plus",
@@ -1566,6 +1548,24 @@
    "status": "check",
    "why": "경력 요건이 공고에 표시되지 않음",
    "first_seen": "2026-12-23"
+  },
+  {
+   "id": "toss:7996948003",
+   "source": "toss",
+   "company": "토스증권",
+   "title": "IT Planning Manager",
+   "url": "https://toss.im/career/job-detail?gh_jid=7996948003",
+   "location": "Seoul",
+   "deadline": null,
+   "posted": "2026-09-16",
+   "role": "pm",
+   "ai": false,
+   "exp": null,
+   "years": null,
+   "emp": "regular",
+   "status": "check",
+   "why": "경력 요건이 공고에 표시되지 않음",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "oliveyoung:237237",
@@ -2234,24 +2234,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "toss:7531919003",
-   "source": "toss",
-   "company": "토스뱅크",
-   "title": "IT Governance Manager",
-   "url": "https://toss.im/career/job-detail?gh_jid=7531919003",
-   "location": "Seoul",
-   "deadline": "2026-12-27",
-   "posted": "2025-11-18",
-   "role": "pm",
-   "ai": false,
-   "exp": null,
-   "years": null,
-   "emp": "regular",
-   "status": "check",
-   "why": "경력 요건이 공고에 표시되지 않음",
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "toss:7340738003",
    "source": "toss",
    "company": "토스",
@@ -2304,6 +2286,24 @@
    "status": "check",
    "why": "경력 요건이 공고에 표시되지 않음",
    "first_seen": "2026-12-23"
+  },
+  {
+   "id": "toss:6577193003",
+   "source": "toss",
+   "company": "토스뱅크",
+   "title": "Corporate Strategy Manager (경영 기획)",
+   "url": "https://toss.im/career/job-detail?gh_jid=6577193003",
+   "location": "Seoul",
+   "deadline": "2026-12-27",
+   "posted": "2025-05-15",
+   "role": "biz",
+   "ai": false,
+   "exp": null,
+   "years": null,
+   "emp": "regular",
+   "status": "check",
+   "why": "경력 요건이 공고에 표시되지 않음",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "toss:6537982003",
@@ -2492,17 +2492,17 @@
    "name": "네이버 계열",
    "home": "https://recruit.navercorp.com/rcrt/list.do",
    "status": "ok",
-   "last_ok": "2026-12-23",
-   "total": 25,
-   "kept": 9
+   "last_ok": "2026-12-24",
+   "total": 27,
+   "kept": 8
   },
   {
    "id": "kakao",
    "name": "카카오 계열",
    "home": "https://careers.kakao.com/jobs",
    "status": "ok",
-   "last_ok": "2026-12-23",
-   "total": 96,
+   "last_ok": "2026-12-24",
+   "total": 95,
    "kept": 14
   },
   {
@@ -2510,7 +2510,7 @@
    "name": "라인",
    "home": "https://careers.linecorp.com/ko/jobs",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 24,
    "kept": 2
   },
@@ -2519,8 +2519,8 @@
    "name": "쿠팡",
    "home": "https://www.coupang.jobs/kr/",
    "status": "ok",
-   "last_ok": "2026-12-23",
-   "total": 352,
+   "last_ok": "2026-12-24",
+   "total": 351,
    "kept": 10
   },
   {
@@ -2538,8 +2538,8 @@
    "name": "당근",
    "home": "https://careers.daangn.com/jobs/",
    "status": "ok",
-   "last_ok": "2026-12-23",
-   "total": 48,
+   "last_ok": "2026-12-24",
+   "total": 47,
    "kept": 2
   },
   {
@@ -2547,16 +2547,16 @@
    "name": "토스 계열",
    "home": "https://toss.im/career/jobs",
    "status": "ok",
-   "last_ok": "2026-12-23",
-   "total": 443,
-   "kept": 40
+   "last_ok": "2026-12-24",
+   "total": 449,
+   "kept": 41
   },
   {
    "id": "zigbang",
    "name": "직방",
    "home": "https://zigbang.career.greetinghr.com/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 13,
    "kept": 1
   },
@@ -2565,7 +2565,7 @@
    "name": "야놀자",
    "home": "https://yanolja.wd102.myworkdayjobs.com/ko-KR/External_Yanolja",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 3,
    "kept": 0
   },
@@ -2584,7 +2584,7 @@
    "name": "카카오페이",
    "home": "https://kakaopay.career.greetinghr.com/ko/main",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 41,
    "kept": 8
   },
@@ -2593,8 +2593,8 @@
    "name": "카카오모빌리티",
    "home": "https://kakaomobility.career.greetinghr.com/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-23",
-   "total": 21,
+   "last_ok": "2026-12-24",
+   "total": 23,
    "kept": 3
   },
   {
@@ -2602,7 +2602,7 @@
    "name": "카카오엔터프라이즈",
    "home": "https://careers.kakaoenterprise.com/ko/intro",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 13,
    "kept": 0
   },
@@ -2611,8 +2611,8 @@
    "name": "NHN 계열",
    "home": "https://careers.nhn.com/recruits",
    "status": "ok",
-   "last_ok": "2026-12-23",
-   "total": 52,
+   "last_ok": "2026-12-24",
+   "total": 53,
    "kept": 3
   },
   {
@@ -2620,7 +2620,7 @@
    "name": "KT 계열",
    "home": "https://recruit.kt.com/careers",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 20,
    "kept": 1
   },
@@ -2629,8 +2629,8 @@
    "name": "무신사·29CM",
    "home": "https://www.musinsacareers.com/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-23",
-   "total": 96,
+   "last_ok": "2026-12-24",
+   "total": 99,
    "kept": 1
   },
   {
@@ -2638,8 +2638,8 @@
    "name": "컬리",
    "home": "https://kurly.career.greetinghr.com/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-23",
-   "total": 73,
+   "last_ok": "2026-12-24",
+   "total": 72,
    "kept": 2
   },
   {
@@ -2647,7 +2647,7 @@
    "name": "올리브영",
    "home": "https://career.oliveyoung.com/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 187,
    "kept": 4
   },
@@ -2656,7 +2656,7 @@
    "name": "여기어때",
    "home": "https://gccompany.career.greetinghr.com/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 21,
    "kept": 0
   },
@@ -2665,7 +2665,7 @@
    "name": "마이리얼트립",
    "home": "https://myrealtrip.career.greetinghr.com/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 8,
    "kept": 3
   },
@@ -2674,7 +2674,7 @@
    "name": "버킷플레이스(오늘의집)",
    "home": "https://www.bucketplace.com/careers/",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 60,
    "kept": 5
   },
@@ -2683,7 +2683,7 @@
    "name": "쏘카",
    "home": "https://www.socarcorp.kr/careers/jobs",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 13,
    "kept": 0
   },
@@ -2692,7 +2692,7 @@
    "name": "업스테이지",
    "home": "https://careers.upstage.ai/ko/hiring",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 51,
    "kept": 19
   },
@@ -2701,7 +2701,7 @@
    "name": "한글과컴퓨터",
    "home": "https://hancom.career.greetinghr.com/ko/guide",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 2,
    "kept": 0
   },
@@ -2710,7 +2710,7 @@
    "name": "왓챠",
    "home": "https://watchateam.career.greetinghr.com/ko/intro",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 1,
    "kept": 0
   },
@@ -2719,7 +2719,7 @@
    "name": "캐치테이블",
    "home": "https://career.catchtable.co.kr/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 42,
    "kept": 3
   },
@@ -2728,7 +2728,7 @@
    "name": "데브시스터즈",
    "home": "https://careers.devsisters.com/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 0,
    "kept": 0
   },
@@ -2737,7 +2737,7 @@
    "name": "버즈빌",
    "home": "https://buzzvil.career.greetinghr.com/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 11,
    "kept": 0
   },
@@ -2756,8 +2756,8 @@
    "name": "키다리스튜디오·레진",
    "home": "https://kstd-lezhin.career.greetinghr.com/ko/career",
    "status": "ok",
-   "last_ok": "2026-12-23",
-   "total": 41,
+   "last_ok": "2026-12-24",
+   "total": 40,
    "kept": 15
   },
   {
@@ -2785,7 +2785,7 @@
    "name": "요기요",
    "home": "https://wesangcareer.ninehire.site",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 10,
    "kept": 0
   },
@@ -2804,7 +2804,7 @@
    "name": "채널톡",
    "home": "https://channel.io/kr/careers",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 50,
    "kept": 0
   },
@@ -2813,7 +2813,7 @@
    "name": "아임웹",
    "home": "https://team.imweb.me/career",
    "status": "ok",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "total": 19,
    "kept": 0
   },
@@ -2822,8 +2822,8 @@
    "name": "뱅크샐러드",
    "home": "https://corp.banksalad.com/jobs/",
    "status": "ok",
-   "last_ok": "2026-12-23",
-   "total": 23,
+   "last_ok": "2026-12-24",
+   "total": 27,
    "kept": 1
   }
  ]
