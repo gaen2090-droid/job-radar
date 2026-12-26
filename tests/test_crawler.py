@@ -28,7 +28,7 @@ class Filters(unittest.TestCase):
             (None, "Product Manager", "경력"),
             (None, "브랜드 마케터", "", "", "마케팅 경력 5년 이상이신 분"),
             ("check", "브랜드 마케터", "", "", "10년 이상 사랑받은 서비스"),
-            ("match", "AI 서비스 기획자", "경력 5년 이상"),
+            ("match", "AI 서비스 기획자", "경력 3년 이상"),
             ("match", "생성형 AI 콘텐츠 에디터", "경력"),
             ("match", "AI 데이터 라벨링 운영 담당", "경력"),
             (None, "AI Engineer", "신입"),
@@ -60,7 +60,8 @@ class Filters(unittest.TestCase):
             (None, "Head of AI Product Manager", "경력"),
             (None, "AI 서비스 기획 팀장", "경력"),
             (None, "AI Product Manager", "경력 10년 이상"),
-            ("match", "AI Product Manager", "경력 5년 이상"),
+            (None, "AI Product Manager", "경력 5년 이상"),
+            ("match", "AI Product Manager", "경력 4년 이상"),
             ("match", "성장 마케터 (Lead Generation)", "신입"),
             ("match", "현장 마케팅 시장 조사", "신입"),
             ("check", "International Marketing Manager"),                     # intern 오탐 방지

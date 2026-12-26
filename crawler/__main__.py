@@ -7,7 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from .filters import classify_emp, classify_exp, classify_role, evaluate
+from .filters import classify_emp, classify_exp, classify_role, evaluate, too_senior
 from .http import RobotsBlocked, get
 from .sources import ADAPTERS, strip_html
 
@@ -110,7 +110,8 @@ def main():
     jobs, sources = [], []
     for c in companies:
         info = {"id": c["id"], "name": c["name"], "home": c["home"]}
-        old = [j for j in prev_jobs.values() if j["source"] == c["id"] and not (j["deadline"] and j["deadline"] < today)]
+        old = [j for j in prev_jobs.values() if j["source"] == c["id"] and not (j["deadline"] and j["deadline"] < today)
+               and not too_senior(j["title"], j["years"])]
         if c["id"] not in results:  # --only 로 건너뛴 회사는 그대로 둔다
             jobs += old
             if c["id"] in prev_src:

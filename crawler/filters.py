@@ -35,7 +35,7 @@ OTHER_JOB = rx(r"영업|세일즈|sales|교사|teacher|변호사|lawyer|counsel|
 POOL = rx(r"인재\s*(?:풀|pool)|talent\s*pool")
 SENIOR = rx(r"시니어(?!\s*(?:유저|사용자|고객|[/·&]))|[팀파트실본부센터]장(?=$|[\s,()\[\]/_-])|책임자|임원|리더|리드(?!\s*(?:제너|젠|미))|디렉터"
             r"|" + word(r"senior|sr|head|director|leader|lead(?!\s*gen)|chief|principal|vp|c[emotfp]o"))
-MAX_YEARS = 7  # 이 연차 이상을 요구하면 AI 직무나 계약직이어도 제외 (주니어 기준)
+MAX_YEARS = 5  # 이 연차 이상을 요구하면 AI 직무나 계약직이어도 제외 (주니어 기준)
 BIZ_STRONG = rx(r"사업\s*(?:기획|개발)|전략\s*기획|business\s*development")
 BIZ = rx(r"사업\s*(?:기획|개발|전략|운영|담당)|전략\s*기획|비즈니스|business|(?:서비스|상품|제휴|플랫폼|게임)\s*(?:전략|운영|제휴)"
          r"|제휴|strategy|신사업|" + word("pmo|bd"))
@@ -155,6 +155,10 @@ def classify_emp(structured="", title="", text=""):
 
 
 # --- 종합 판정 -------------------------------------------------------------
+def too_senior(title, years):
+    return bool(SENIOR.search(title)) or (years or 0) >= MAX_YEARS
+
+
 def evaluate(raw, ai_company=False):
     title, jobs, text = raw["title"], raw.get("jobs") or [], raw.get("text") or ""
     role = classify_role(title, jobs)
@@ -165,7 +169,7 @@ def evaluate(raw, ai_company=False):
     emp = classify_emp(raw.get("emp"), title, text)
     out = {"role": role, "ai": ai, "exp": exp, "years": years, "emp": emp}
 
-    if SENIOR.search(title) or (years or 0) >= MAX_YEARS:
+    if too_senior(title, years):
         return None
     if emp in ("intern_trial", "part"):
         return None
