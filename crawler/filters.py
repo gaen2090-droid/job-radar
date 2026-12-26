@@ -18,7 +18,7 @@ AI = rx(word("ai|llm|gpt|genai|ax") + r"|인공지능|생성형|챗봇|chatbot|�
 
 # --- 직무 ---------------------------------------------------------------
 HARD_NO = rx(  # 개발·디자인·연구 등: 제목에 있으면 제외
-    r"개발자|엔지니어|engineer|developer|scientist|사이언티스트|researcher|연구원|리서처|architect|아키텍트"
+    r"프로그래머|programmer|프로그래밍\s*담당|모델러|애니메이터|animator|아티스트|artist|원화|사운드|그래픽|개발자|엔지니어|engineer|developer|scientist|사이언티스트|researcher|연구원|리서처|architect|아키텍트"
     r"|(?:프론트엔드|백엔드|서버|앱|웹|소프트웨어|플랫폼|시스템|sw|ios|android|안드로이드|모델|게임|클라이언트)\s*개발"
     r"|front-?end|back-?end|devops|디자이너|designer|데이터\s*분석|data\s*analy|애널리스트"
     r"|" + word("sre|qa|dba|ml|r&d"))
@@ -31,7 +31,7 @@ MARKETING = rx(r"마케팅|마케터|marketing|marketer|그로스|growth|퍼포�
 CONTENT = rx(r"콘텐츠|컨텐츠|content|에디터|editor|ux\s*라이[터팅]|ux\s*writ|영상\s*(?:기획|제작)|크리에이터|웹툰|커뮤니티|큐레이[터션]")
 # 회사가 붙인 직군이 마케팅·사업이어도 제목이 이렇면 제외 (마케팅·사업개발·PM이 함께 적힌 경우는 예외)
 OTHER_JOB = rx(r"영업|세일즈|sales|교사|teacher|변호사|lawyer|counsel|컴플라이언스|compliance|준법|audit|프런트|식음료|재고"
-               r"|서비스\s*개발\s*$|" + word("hrd|amd"))
+               r"|서비스\s*개발(?!.*기획)|연구\s*(?:및|개발\s*담당)|" + word("hrd|amd"))
 POOL = rx(r"인재\s*(?:풀|pool)|talent\s*pool")
 SENIOR = rx(r"시니어(?!\s*(?:유저|사용자|고객|[/·&]))|[팀파트실본부센터]장(?=$|[\s,()\[\]/_-])|책임자|임원|리더|리드(?!\s*(?:제너|젠|미))|디렉터"
             r"|" + word(r"senior|sr|head|director|leader|lead(?!\s*gen)|chief|principal|vp|c[emotfp]o"))
@@ -92,6 +92,20 @@ def classify_role(title, jobs=()):
     return None
 
 
+# 게임 회사(companies.json의 "game": true)의 기획 직군은 IT 서비스 기획과 따로 분류한다
+GAME_DESIGN = rx(r"기획|(?:game|level|content|system|combat|narrative)\s*designer|시나리오\s*(?:작가|라이터)|planner")
+GAME_NOT = rx(r"(?:사업|서비스|마케팅|전략|상품|플랫폼|웹|앱|프로모션|이벤트|운영|행사|제휴|브랜드|커뮤니티|방송|영상|교육|프로그램)\s*[/·&]?\s*기획")
+
+# 직무를 나누지 않고 뽑는 신입 공채·통합 인턴십
+OPEN_HIRING = rx(r"공채|공개\s*채용|통합\s*채용|신입\s*사원|채용\s*(?:전환|연계)\s*형\s*인턴(?:십|쉽)?|인턴(?:십|쉽)\s*(?:#|\d|프로그램|모집|채용|\(|$)|internship\s*(?:program|,|$)")
+TECHY = rx(r"엔지니어링|engineering|개발|디자인|design|연구|" + word("tech|qa|it"))
+
+
+def is_open_hiring(title, jobs=()):
+    text = " ".join([title, *(j or "" for j in jobs)])
+    return bool(OPEN_HIRING.search(title)) and not any(r.search(text) for r in (HARD_NO, OTHER_JOB, BACK_OFFICE, POOL, TECHY))
+
+
 # --- 경력 ---------------------------------------------------------------
 YEARS = rx(r"(\d{1,2})\s*년?\s*[~\-–]\s*\d{1,2}\s*년|(\d{1,2})\s*년\s*(?:이상|차\s*이상|[~\-–]|↑)|(\d{1,2})\s*\+?\s*years")
 
@@ -107,16 +121,21 @@ def classify_exp(structured="", title="", text=""):
         if re.search(r"신입|new_?\s*comer|entry[- ]level|new\s*grad|졸업\s*예정", src, re.I):
             return "new", None
         if years or re.search(r"경력|experienced|시니어|senior|" + word("lead|head") + r"|팀장|리드(?!미)", src, re.I):
+            if years is None:
+                years = _text_years(text or "")
             return ("career", years) if years != 0 else ("new", None)
     text = text or ""
     if re.search(r"경력\s*(?:은\s*)?무관|신입\s*(?:지원\s*)?(?:도\s*)?(?:지원\s*)?가능|신입\s*[/·,및]\s*경력|신입\s*또는\s*경력|(?:신입|대졸)\s*(?:채용|공채|모집)|졸업\s*예정", text):
         return "any", None
+    n = _text_years(text)
+    return (None, None) if n is None else ("career", n) if n else ("new", None)
+
+
+def _text_years(text):
     for m in YEARS.finditer(text):
-        near = text[max(0, m.start() - 30):m.end() + 40]
-        if re.search(r"경력|경험|실무|experience", near, re.I):
-            n = int(next(g for g in m.groups() if g))
-            return ("career", n) if n else ("new", None)
-    return None, None
+        if re.search(r"경력|경험|실무|experience", text[max(0, m.start() - 30):m.end() + 40], re.I):
+            return int(next(g for g in m.groups() if g))
+    return None
 
 
 def _years(s):
@@ -159,9 +178,15 @@ def too_senior(title, years):
     return bool(SENIOR.search(title)) or (years or 0) >= MAX_YEARS
 
 
-def evaluate(raw, ai_company=False):
+def evaluate(raw, ai_company=False, game=False):
     title, jobs, text = raw["title"], raw.get("jobs") or [], raw.get("text") or ""
     role = classify_role(title, jobs)
+    if game and role in (None, "pm", "content") and not HARD_NO.search(title) and not POOL.search(title) \
+            and not PM.search(title) and not GAME_NOT.search(title) and not BACK_OFFICE.search(title) \
+            and GAME_DESIGN.search(title):
+        role = "game"
+    if not role and is_open_hiring(title, jobs):
+        role = "open"
     if not role:
         return None
     ai = ai_company or bool(AI.search(title) or any(AI.search(j or "") for j in jobs))
@@ -175,6 +200,10 @@ def evaluate(raw, ai_company=False):
         return None
     if emp == "intern":
         return {**out, "status": "check", "why": "인턴 전환 여부가 공고에 표시되지 않음"}
+    if role == "open":
+        if exp == "career":
+            return None
+        return {**out, "status": "check", "why": "직무를 나누지 않은 통합 채용이라 모집 직무 확인 필요"}
     if emp == "assistant":
         return {**out, "status": "check", "why": "단기 근무하는 어시스턴트 직군이라 근무 기간과 시간 확인 필요"}
     if emp in ("intern_convert", "contract") or exp in ("new", "any") or ai:

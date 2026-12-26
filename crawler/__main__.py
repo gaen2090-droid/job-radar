@@ -1,5 +1,6 @@
 """python -m crawler [--only naver,kakao]"""
 import argparse
+import html
 import json
 import re
 import sys
@@ -7,7 +8,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from .filters import classify_emp, classify_exp, classify_role, evaluate, too_senior
+from .filters import AI, classify_emp, classify_exp, classify_role, evaluate, too_senior
 from .http import RobotsBlocked, get
 from .sources import ADAPTERS, strip_html
 
@@ -33,11 +34,14 @@ def norm_date(v):
     return "-".join(m.groups())
 
 
-def enrich(raw, cache, key, budget):
+def enrich(raw, cache, key, budget, ai_company):
     """목록에 경력/전환 정보가 없을 때만 상세 페이지 본문을 확인한다."""
     if raw.get("text") or not raw.get("url") or not classify_role(raw["title"], raw["jobs"]):
         return
-    unknown = classify_exp(raw.get("exp"), raw["title"])[0] is None or classify_emp(raw.get("emp"), raw["title"]) == "intern"
+    exp0, years0 = classify_exp(raw.get("exp"), raw["title"])
+    need_years = exp0 == "career" and years0 is None and (
+        ai_company or AI.search(raw["title"]) or classify_emp(raw.get("emp"), raw["title"]) == "contract")  # "경력"으로만 적힌 공고는 본문에서 연차를 찾는다
+    unknown = exp0 is None or need_years or classify_emp(raw.get("emp"), raw["title"]) == "intern"
     if not unknown:
         return
     if key not in cache:
@@ -45,7 +49,7 @@ def enrich(raw, cache, key, budget):
             return
         budget[0] -= 1
         try:
-            text = strip_html(get(raw["url"]))
+            text = strip_html(get(raw.get("detail") or raw["url"]))
         except Exception:
             return
         # 본문은 저장하지 않고 판정에 필요한 문구만 요약해 남긴다
@@ -54,7 +58,8 @@ def enrich(raw, cache, key, budget):
                       "emp": {"intern_convert": "채용연계형", "intern_trial": "체험형"}.get(classify_emp("인턴", "", text), "")
                       if classify_emp(raw.get("emp"), raw["title"]) == "intern" else ""}
     c = cache[key]
-    raw["exp"] = f"{raw.get('exp') or ''} {c['exp']}".strip()
+    if not need_years or re.match(r"경력 \d", c["exp"]):
+        raw["exp"] = f"{raw.get('exp') or ''} {c['exp']}".strip()
     raw["emp"] = f"{raw.get('emp') or ''} {c['emp']}".strip()
 
 
@@ -62,7 +67,7 @@ def crawl(c, cache, today):
     rows = ADAPTERS[c["type"]](c)
     budget, out = [MAX_DETAILS], []
     for raw in rows:
-        raw["title"] = re.sub(r"\s+", " ", raw.get("title") or "").strip()
+        raw["title"] = re.sub(r"\s+", " ", html.unescape(raw.get("title") or "")).strip()
         raw["jobs"] = [str(j) for j in raw.get("jobs") or [] if j]
         deadline = norm_date(raw.get("deadline"))
         if not raw["title"] or (deadline and deadline < today):
@@ -70,8 +75,8 @@ def crawl(c, cache, today):
         if re.search(r"일본|japan|tokyo|도쿄|singapore|싱가포르|taiwan|대만|미국|베트남", raw.get("location") or "", re.I):
             continue  # 해외 근무
         key = f"{c['id']}:{raw['id']}"
-        enrich(raw, cache, key, budget)
-        res = evaluate(raw, c.get("ai_company", False))
+        enrich(raw, cache, key, budget, c.get("ai_company", False))
+        res = evaluate(raw, c.get("ai_company", False), c.get("game", False))
         if res:
             out.append({"id": key, "source": c["id"], "company": raw.get("company") or c["name"], "title": raw["title"],
                         "url": raw.get("url") or c["home"], "location": raw.get("location") or "", "deadline": deadline,

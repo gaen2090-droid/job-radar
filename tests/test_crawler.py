@@ -55,6 +55,9 @@ class Filters(unittest.TestCase):
             (None, "Sr. Strategy Manager", "NOT_MATTER"),
             ("check", "[어시스턴트] 틴즈 & 시니어 유저 그로스 지원", "신입"),
             (None, "AI 서비스 개발", "경력"),
+            (None, "AI 웹서비스 개발 담당", "신입"),
+            (None, "Game AI R&D 담당", "신입"),
+            (None, "AI 연구 및 서비스 개발(HCI) 채용", "신입"),
             (None, "AI 플랫폼 운영 리더", "경력"),
             (None, "AI-BPO Unit Leader", "", "계약직"),
             (None, "Head of AI Product Manager", "경력"),
@@ -68,6 +71,24 @@ class Filters(unittest.TestCase):
         ]:
             with self.subTest(a):
                 self.assertEqual(st(*a), want)
+
+
+    def test_game_and_open_hiring(self):
+        def g(title, exp="", emp="", jobs=()):
+            r = evaluate({"title": title, "exp": exp, "emp": emp, "jobs": list(jobs)}, game=True)
+            return r and (r["role"], r["status"])
+        self.assertEqual(g("PC 전투 기획자", "신입"), ("game", "match"))
+        self.assertEqual(g("모바일 게임 사업 기획", "신입"), ("biz", "match"))
+        self.assertEqual(g("신작 서비스 기획", "신입"), ("pm", "match"))
+        self.assertIsNone(g("콘텐츠 프로그래머", "신입"))
+        self.assertIsNone(g("전투 기획자", "경력"))
+        self.assertEqual(g("2027년 채용전환형 인턴십 #2", "신입", "인턴", ["인턴십"]), ("open", "check"))
+        self.assertIsNone(g("QA 신입사원 모집", "신입"))
+        self.assertIsNone(g("Global Internship, Summer 2027", "신입", "인턴", ["공통", "Tech"]))
+
+    def test_years_from_text(self):
+        self.assertIsNone(st("AI 서비스 기획", "경력", "", "유관 업무 경력 5년 이상 7년 미만"))
+        self.assertEqual(st("AI 서비스 기획", "경력", "", "관련 경력 2년 이상"), "match")
 
 
 class Robots(unittest.TestCase):

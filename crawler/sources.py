@@ -1,15 +1,16 @@
 """채용 사이트별 수집기. 각 함수는 공통 형식의 dict 목록을 돌려준다.
 
-{id, title, url, company?, jobs[], exp, emp, deadline, posted, location, text?}
-text(본문)는 판정에만 쓰고 저장하지 않는다.
+{id, title, url, company?, jobs[], exp, emp, deadline, posted, location, text?, detail?}
+text(본문)는 판정에만 쓰고 저장하지 않는다. detail은 본문을 받는 주소가 url과 다를 때만 넣는다.
 """
 import html as H
 import json
 import re
+from datetime import datetime, timedelta, timezone
 from urllib.parse import urlsplit
 
 from .filters import classify_role
-from .http import get, get_json
+from .http import RobotsBlocked, get, get_json
 
 
 def strip_html(s):
@@ -256,11 +257,61 @@ def channeltalk(c):
             if (r.get("country") or "KR") == "KR"]
 
 
+def _ms_date(ms):
+    return datetime.fromtimestamp(ms / 1000, timezone(timedelta(hours=9))).date().isoformat() if ms else None
+
+
 # --- 여러 회사가 같이 쓰는 채용 솔루션 ---------------------------------------
+def netmarble(c):
+    d = get_json("https://career.netmarble.com/api/v1/apply/announces", params={"page": 1, "size": 1000},
+                 headers={"Referer": c["home"]})
+    return [{"id": r["carAnnoId"], "title": r.get("annoSubject"), "company": r.get("companyNm"),
+             "url": f"https://career.netmarble.com/announce/view?anno_id={r['carAnnoId']}",
+             "detail": f"https://career.netmarble.com/api/v1/apply/announces/{r['carAnnoId']}/view", "jobs": [r.get("carWorkGroupNm")],
+             "exp": {"공통": "경력무관"}.get(r.get("reqTypeNm"), r.get("reqTypeNm")), "emp": r.get("entTypeNm"),
+             "deadline": r.get("endDate"), "posted": r.get("staDate")} for r in need(d, "content")]
+
+
+def smilegate(c):
+    d = get_json("https://careers.smilegate.com/api/apply/announce/guest", headers={"Referer": c["home"]}, body={
+        **{k: [] for k in ("careerTypeCd", "companyCd", "gameGenreCd", "hireTypeCd", "jobDtlCd", "jobMainCd")},
+        "pageIndex": 1, "pageSize": 500, "projectSeq": None, "usreId": None})
+    return [{"id": r["announceSeq"], "title": r.get("title"), "company": r.get("companyNm"),
+             "url": f"https://careers.smilegate.com/apply/announce/view?seq={r['announceSeq']}",
+             "detail": f"https://careers.smilegate.com/api/apply/announce/guest/{r['announceSeq']}",
+             "jobs": [r.get("jobDtlNm"), r.get("jobMainNm")], "exp": r.get("careerTypeNm"), "emp": r.get("hireTypeNm"),
+             "deadline": r.get("endDate")} for r in need(d, "announce")]
+
+
+def pearlabyss(c):
+    page = get(c["home"])
+    out = {}
+    for no, body in re.findall(r'<a href="[^"]*_jobOpeningNo=(\d+)"[^>]*class="career_list_item"[^>]*>(.*?)</a>', page, re.S):
+        cell = {k: strip_html(v) for k, v in re.findall(r'<div class="list_category cell_(\w+)">(.*?)</div>', body, re.S)}
+        title = re.search(r'<p class="title">(.*?)</p>', body, re.S)
+        due = re.search(r'<span class="full_day">(.*?)</span>', body, re.S)
+        dates = re.findall(r"\d{4}[-.]\d{2}[-.]\d{2}", due.group(1) if due else "")
+        out[no] = {"id": no, "title": strip_html(title.group(1)) if title else "", "jobs": [cell.get("category")],
+                   "url": f"https://www.pearlabyss.com/ko-KR/Company/Careers/detail?_jobOpeningNo={no}",
+                   "exp": cell.get("career"), "emp": cell.get("work_type"), "location": cell.get("office"),
+                   "deadline": dates[-1] if dates else None}
+    if not out:
+        raise ValueError("공고 목록을 찾지 못함 (페이지 구조 변경 가능성)")
+    return list(out.values())
+
+
+def manual(c):
+    raise RobotsBlocked(c["reason"])
+
+
+def lever(c):
+    return [_lever(r) for r in get_json(f"https://api.lever.co/v0/postings/{c['board']}", params={"mode": "json"})]
+
+
 def _lever(r):
     cat = r.get("categories") or {}
     return {"id": r["id"], "title": r.get("text"), "url": r.get("hostedUrl"), "jobs": [cat.get("team")],
-            "emp": cat.get("commitment"), "location": cat.get("location"),
+            "emp": cat.get("commitment"), "posted": _ms_date(r.get("createdAt")), "location": cat.get("location"),
             "text": strip_html(" ".join([r.get("descriptionPlain") or ""] + [x.get("content") or "" for x in r.get("lists") or []]))}
 
 
@@ -272,7 +323,10 @@ def greenhouse(c):
         if not re.search(r"korea|seoul|한국|서울|pangyo|판교", loc, re.I):
             continue
         out.append({"id": r["id"], "title": r.get("title"), "url": r.get("absolute_url"), "location": loc,
-                    "jobs": names(r.get("departments")), "deadline": r.get("application_deadline"), "posted": r.get("first_published"),
+                    "jobs": names(r.get("departments")), "company": c.get("company"),
+                    "emp": next((str(m["value"]) for m in r.get("metadata") or []
+                                 if m.get("name") == "Employment Type" and m.get("value")), ""),
+                    "deadline": r.get("application_deadline"), "posted": r.get("first_published"),
                     "text": strip_html(r.get("content"))})
     return out
 
@@ -389,4 +443,5 @@ def recruiter(c):
 
 
 ADAPTERS = {f.__name__: f for f in (naver, kakao, line, toss, daangn, woowahan, kakaobank, nhn, kt, socar, imweb,
-                                    banksalad, bucketplace, channeltalk, workday, greenhouse, greeting, ninehire, recruiter)}
+                                    banksalad, bucketplace, channeltalk, workday,
+                                    netmarble, smilegate, pearlabyss, manual, lever, greenhouse, greeting, ninehire, recruiter)}
