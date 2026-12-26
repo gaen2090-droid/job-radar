@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:42+09:00",
+ "updated": "2026-12-27T02:44+09:00",
  "jobs": [
   {
    "id": "kakao:S-4812",
@@ -54,24 +54,6 @@
    "status": "match",
    "why": "",
    "first_seen": "2026-12-23"
-  },
-  {
-   "id": "kakaopay:249527",
-   "source": "kakaopay",
-   "company": "카카오페이",
-   "title": "프로덕트 매니저 - AI 플랫폼",
-   "url": "https://kakaopay.career.greetinghr.com/ko/o/249527",
-   "location": "경기도 성남시 분당구 판교역로 166",
-   "deadline": null,
-   "posted": "2026-12-23",
-   "role": "pm",
-   "ai": true,
-   "exp": "career",
-   "years": 5,
-   "emp": "regular",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-24"
   },
   {
    "id": "daangn:8231371003",
@@ -794,24 +776,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "line:3164",
-   "source": "line",
-   "company": "LINE Plus",
-   "title": "Oneable AI Product Manager",
-   "url": "https://careers.linecorp.com/ko/jobs/3164",
-   "location": "Bundang",
-   "deadline": null,
-   "posted": "2026-11-30",
-   "role": "pm",
-   "ai": true,
-   "exp": "career",
-   "years": 5,
-   "emp": "contract",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "kakao:S-4799",
    "source": "kakao",
    "company": "카카오모빌리티",
@@ -1112,24 +1076,6 @@
    "ai": true,
    "exp": "any",
    "years": null,
-   "emp": "regular",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "lezhin:245170",
-   "source": "lezhin",
-   "company": "키다리스튜디오·레진",
-   "title": "AI 캐릭터 채팅 콘텐츠 기획 담당 (5년 이상)",
-   "url": "https://kstd-lezhin.career.greetinghr.com/ko/o/245170",
-   "location": "대한민국 서울특별시 성동구 연무장11길 8",
-   "deadline": null,
-   "posted": "2026-11-17",
-   "role": "content",
-   "ai": true,
-   "exp": "career",
-   "years": 5,
    "emp": "regular",
    "status": "match",
    "why": "",
@@ -1586,24 +1532,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "catchtable:235928",
-   "source": "catchtable",
-   "company": "캐치테이블",
-   "title": "AX Manager (6년차 이상)",
-   "url": "https://career.catchtable.co.kr/ko/o/235928",
-   "location": "경기도 성남시 분당구 대왕판교로 660",
-   "deadline": null,
-   "posted": "2026-09-07",
-   "role": "ai",
-   "ai": true,
-   "exp": "career",
-   "years": 6,
-   "emp": "regular",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "lezhin:235834",
    "source": "lezhin",
    "company": "키다리스튜디오·레진",
@@ -1766,42 +1694,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "upstage:232192",
-   "source": "upstage",
-   "company": "업스테이지",
-   "title": "PR Manager - Platform Service",
-   "url": "https://careers.upstage.ai/ko/o/232192",
-   "location": "",
-   "deadline": null,
-   "posted": "2026-08-06",
-   "role": "marketing",
-   "ai": true,
-   "exp": "career",
-   "years": 5,
-   "emp": "regular",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "upstage:232187",
-   "source": "upstage",
-   "company": "업스테이지",
-   "title": "Marketing Manager",
-   "url": "https://careers.upstage.ai/ko/o/232187",
-   "location": "",
-   "deadline": null,
-   "posted": "2026-08-06",
-   "role": "marketing",
-   "ai": true,
-   "exp": "career",
-   "years": 5,
-   "emp": "regular",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "toss:7830494003",
    "source": "toss",
    "company": "토스뱅크",
@@ -1928,24 +1820,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "lezhin:201004",
-   "source": "lezhin",
-   "company": "키다리스튜디오·레진",
-   "title": "AI 캐릭터 채팅 서비스 기획 담당 (5년 이상)",
-   "url": "https://kstd-lezhin.career.greetinghr.com/ko/o/201004",
-   "location": "대한민국 서울특별시 성동구 연무장11길 8",
-   "deadline": null,
-   "posted": "2026-05-26",
-   "role": "pm",
-   "ai": true,
-   "exp": "career",
-   "years": 5,
-   "emp": "regular",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "toss:7739173003",
    "source": "toss",
    "company": "토스뱅크",
@@ -1964,24 +1838,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "upstage:216061",
-   "source": "upstage",
-   "company": "업스테이지",
-   "title": "Full-stack Product Manager - Upstage Studio",
-   "url": "https://careers.upstage.ai/ko/o/216061",
-   "location": "",
-   "deadline": null,
-   "posted": "2026-05-12",
-   "role": "pm",
-   "ai": true,
-   "exp": "career",
-   "years": 5,
-   "emp": "regular",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "toss:7637811003",
    "source": "toss",
    "company": "토스플레이스",
@@ -1997,24 +1853,6 @@
    "emp": "regular",
    "status": "check",
    "why": "경력 요건이 공고에 표시되지 않음",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "upstage:206567",
-   "source": "upstage",
-   "company": "업스테이지",
-   "title": "AI Project Manager - Cloud",
-   "url": "https://careers.upstage.ai/ko/o/206567",
-   "location": "",
-   "deadline": null,
-   "posted": "2026-03-14",
-   "role": "pm",
-   "ai": true,
-   "exp": "career",
-   "years": 5,
-   "emp": "regular",
-   "status": "match",
-   "why": "",
    "first_seen": "2026-12-23"
   },
   {
@@ -2066,24 +1904,6 @@
    "ai": true,
    "exp": "career",
    "years": 3,
-   "emp": "regular",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "upstage:204785",
-   "source": "upstage",
-   "company": "업스테이지",
-   "title": "Solar Product Manager",
-   "url": "https://careers.upstage.ai/ko/o/204785",
-   "location": "",
-   "deadline": null,
-   "posted": "2026-03-05",
-   "role": "pm",
-   "ai": true,
-   "exp": "career",
-   "years": 5,
    "emp": "regular",
    "status": "match",
    "why": "",
@@ -2512,7 +2332,7 @@
    "status": "ok",
    "last_ok": "2026-12-27",
    "total": 23,
-   "kept": 2
+   "kept": 1
   },
   {
    "id": "coupang",
@@ -2586,7 +2406,7 @@
    "status": "ok",
    "last_ok": "2026-12-27",
    "total": 41,
-   "kept": 8
+   "kept": 7
   },
   {
    "id": "kakaomobility",
@@ -2694,7 +2514,7 @@
    "status": "ok",
    "last_ok": "2026-12-27",
    "total": 51,
-   "kept": 19
+   "kept": 14
   },
   {
    "id": "hancom",
@@ -2721,7 +2541,7 @@
    "status": "ok",
    "last_ok": "2026-12-27",
    "total": 42,
-   "kept": 3
+   "kept": 2
   },
   {
    "id": "devsisters",
@@ -2758,7 +2578,7 @@
    "status": "ok",
    "last_ok": "2026-12-27",
    "total": 40,
-   "kept": 15
+   "kept": 13
   },
   {
    "id": "fastfive",
