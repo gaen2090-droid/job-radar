@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:23+09:00",
+ "updated": "2026-12-27T02:42+09:00",
  "jobs": [
   {
    "id": "kakao:S-4812",
@@ -2500,11 +2500,10 @@
    "id": "kakao",
    "name": "카카오 계열",
    "home": "https://careers.kakao.com/jobs",
-   "status": "error",
-   "last_ok": "2026-12-26",
-   "error": "<urlopen error timed out>",
-   "total": 0,
-   "kept": 0
+   "status": "ok",
+   "last_ok": "2026-12-27",
+   "total": 98,
+   "kept": 16
   },
   {
    "id": "line",
