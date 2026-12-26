@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:02+09:00",
+ "updated": "2026-12-26T15:50+09:00",
  "jobs": [
   {
    "id": "kakao:S-4812",
@@ -2500,10 +2500,11 @@
    "id": "kakao",
    "name": "카카오 계열",
    "home": "https://careers.kakao.com/jobs",
-   "status": "ok",
+   "status": "error",
    "last_ok": "2026-12-26",
-   "total": 98,
-   "kept": 16
+   "error": "<urlopen error timed out>",
+   "total": 0,
+   "kept": 0
   },
   {
    "id": "line",
@@ -2630,7 +2631,7 @@
    "home": "https://www.musinsacareers.com/ko/home",
    "status": "ok",
    "last_ok": "2026-12-26",
-   "total": 99,
+   "total": 101,
    "kept": 1
   },
   {
