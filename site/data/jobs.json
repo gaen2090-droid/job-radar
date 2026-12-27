@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:54+09:00",
+ "updated": "2026-12-27T14:53+09:00",
  "jobs": [
   {
    "id": "smilegate:6319",
@@ -2644,11 +2644,10 @@
    "id": "kakao",
    "name": "카카오 계열",
    "home": "https://careers.kakao.com/jobs",
-   "status": "error",
+   "status": "ok",
    "last_ok": "2026-12-27",
-   "error": "<urlopen error timed out>",
-   "total": 0,
-   "kept": 0
+   "total": 98,
+   "kept": 16
   },
   {
    "id": "line",
