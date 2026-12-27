@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:53+09:00",
+ "updated": "2026-12-27T12:54+09:00",
  "jobs": [
   {
    "id": "smilegate:6319",
@@ -2644,10 +2644,11 @@
    "id": "kakao",
    "name": "카카오 계열",
    "home": "https://careers.kakao.com/jobs",
-   "status": "ok",
+   "status": "error",
    "last_ok": "2026-12-27",
-   "total": 98,
-   "kept": 16
+   "error": "<urlopen error timed out>",
+   "total": 0,
+   "kept": 0
   },
   {
    "id": "line",
@@ -2976,7 +2977,7 @@
    "home": "https://www.krafton.com/careers/jobs/",
    "status": "ok",
    "last_ok": "2026-12-27",
-   "total": 59,
+   "total": 57,
    "kept": 4
   },
   {
