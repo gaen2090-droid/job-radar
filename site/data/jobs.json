@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-28T16:32+09:00",
+ "updated": "2026-12-28T17:53+09:00",
  "jobs": [
+  {
+   "id": "line:3210",
+   "source": "line",
+   "company": "IPX",
+   "title": "Global Licensing Administrator",
+   "url": "https://careers.linecorp.com/ko/jobs/3210",
+   "location": "Gwacheon",
+   "deadline": null,
+   "posted": "2026-12-28",
+   "role": "biz",
+   "ai": false,
+   "exp": null,
+   "years": null,
+   "emp": "contract",
+   "status": "match",
+   "why": "",
+   "first_seen": "2026-12-28"
+  },
   {
    "id": "smilegate:6319",
    "source": "smilegate",
@@ -504,24 +522,6 @@
    "status": "match",
    "why": "",
    "first_seen": "2026-12-23"
-  },
-  {
-   "id": "netmarble:1926",
-   "source": "netmarble",
-   "company": "넷마블",
-   "title": "2027년 넷마블 채용전환형 인턴십 #2 (~12/28 월, 17:00)",
-   "url": "https://career.netmarble.com/announce/view?anno_id=1926",
-   "location": "",
-   "deadline": "2026-12-28",
-   "posted": "2026-12-17",
-   "role": "open",
-   "ai": false,
-   "exp": "new",
-   "years": null,
-   "emp": "intern_convert",
-   "status": "check",
-   "why": "직무를 나누지 않은 통합 채용이라 모집 직무 확인 필요",
-   "first_seen": "2026-12-27"
   },
   {
    "id": "naver:30005850",
@@ -2403,8 +2403,8 @@
    "home": "https://careers.linecorp.com/ko/jobs",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 23,
-   "kept": 1
+   "total": 24,
+   "kept": 2
   },
   {
    "id": "coupang",
@@ -2412,7 +2412,7 @@
    "home": "https://www.coupang.jobs/kr/",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 350,
+   "total": 351,
    "kept": 10
   },
   {
@@ -2440,7 +2440,7 @@
    "home": "https://toss.im/career/jobs",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 353,
+   "total": 354,
    "kept": 28
   },
   {
@@ -2522,7 +2522,7 @@
    "home": "https://www.musinsacareers.com/ko/home",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 103,
+   "total": 104,
    "kept": 1
   },
   {
@@ -2724,7 +2724,7 @@
    "home": "https://www.krafton.com/careers/jobs/",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 41,
+   "total": 37,
    "kept": 4
   },
   {
@@ -2733,8 +2733,8 @@
    "home": "https://career.netmarble.com/announce",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 34,
-   "kept": 1
+   "total": 33,
+   "kept": 0
   },
   {
    "id": "smilegate",
