@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:45+09:00",
+ "updated": "2026-12-28T09:53+09:00",
  "jobs": [
   {
    "id": "smilegate:6319",
@@ -2464,11 +2464,10 @@
    "id": "kakao",
    "name": "카카오 계열",
    "home": "https://careers.kakao.com/jobs",
-   "status": "error",
-   "last_ok": "2026-12-27",
-   "error": "<urlopen error timed out>",
-   "total": 0,
-   "kept": 0
+   "status": "ok",
+   "last_ok": "2026-12-28",
+   "total": 98,
+   "kept": 16
   },
   {
    "id": "line",
@@ -2485,7 +2484,7 @@
    "home": "https://www.coupang.jobs/kr/",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 355,
+   "total": 356,
    "kept": 10
   },
   {
@@ -2577,7 +2576,7 @@
    "home": "https://careers.nhn.com/recruits",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 52,
+   "total": 51,
    "kept": 3
   },
   {
@@ -2613,7 +2612,7 @@
    "home": "https://career.oliveyoung.com/ko/home",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 187,
+   "total": 188,
    "kept": 4
   },
   {
