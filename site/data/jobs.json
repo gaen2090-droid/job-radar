@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:53+09:00",
+ "updated": "2026-12-28T12:53+09:00",
  "jobs": [
   {
    "id": "smilegate:6319",
@@ -596,24 +596,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "catchtable:248336",
-   "source": "catchtable",
-   "company": "캐치테이블",
-   "title": "어필리에이트 어시스턴트 (3개월 인턴)",
-   "url": "https://career.catchtable.co.kr/ko/o/248336",
-   "location": "경기도 성남시 분당구 대왕판교로 660",
-   "deadline": null,
-   "posted": "2026-12-14",
-   "role": "marketing",
-   "ai": false,
-   "exp": "any",
-   "years": null,
-   "emp": "intern",
-   "status": "check",
-   "why": "인턴 전환 여부가 공고에 표시되지 않음",
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "coupang:8466414",
    "source": "coupang",
    "company": "쿠팡",
@@ -863,24 +845,6 @@
    "emp": "intern",
    "status": "check",
    "why": "인턴 전환 여부가 공고에 표시되지 않음",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "kakaopay:247651",
-   "source": "kakaopay",
-   "company": "카카오페이",
-   "title": "[어시스턴트] 브랜드 마케팅 업무 지원",
-   "url": "https://kakaopay.career.greetinghr.com/ko/o/247651",
-   "location": "경기도 성남시 분당구 판교역로 166",
-   "deadline": null,
-   "posted": "2026-12-07",
-   "role": "marketing",
-   "ai": false,
-   "exp": "new",
-   "years": null,
-   "emp": "assistant",
-   "status": "check",
-   "why": "단기 근무하는 어시스턴트 직군이라 근무 기간과 시간 확인 필요",
    "first_seen": "2026-12-23"
   },
   {
@@ -1545,24 +1509,6 @@
    "exp": "career",
    "years": 1,
    "emp": "contract",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "toss:8042384003",
-   "source": "toss",
-   "company": "토스뱅크",
-   "title": "Technical Product Owner (AI)",
-   "url": "https://toss.im/career/job-detail?gh_jid=8042384003",
-   "location": "Seoul",
-   "deadline": null,
-   "posted": "2026-10-22",
-   "role": "pm",
-   "ai": true,
-   "exp": null,
-   "years": null,
-   "emp": "regular",
    "status": "match",
    "why": "",
    "first_seen": "2026-12-23"
@@ -2457,7 +2403,7 @@
    "home": "https://recruit.navercorp.com/rcrt/list.do",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 30,
+   "total": 31,
    "kept": 6
   },
   {
@@ -2484,7 +2430,7 @@
    "home": "https://www.coupang.jobs/kr/",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 356,
+   "total": 351,
    "kept": 10
   },
   {
@@ -2513,7 +2459,7 @@
    "status": "ok",
    "last_ok": "2026-12-28",
    "total": 354,
-   "kept": 30
+   "kept": 29
   },
   {
    "id": "zigbang",
@@ -2521,7 +2467,7 @@
    "home": "https://zigbang.career.greetinghr.com/ko/home",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 13,
+   "total": 14,
    "kept": 1
   },
   {
@@ -2549,8 +2495,8 @@
    "home": "https://kakaopay.career.greetinghr.com/ko/main",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 41,
-   "kept": 7
+   "total": 40,
+   "kept": 6
   },
   {
    "id": "kakaomobility",
@@ -2576,7 +2522,7 @@
    "home": "https://careers.nhn.com/recruits",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 51,
+   "total": 52,
    "kept": 3
   },
   {
@@ -2594,7 +2540,7 @@
    "home": "https://www.musinsacareers.com/ko/home",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 101,
+   "total": 102,
    "kept": 1
   },
   {
@@ -2639,7 +2585,7 @@
    "home": "https://www.bucketplace.com/careers/",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 60,
+   "total": 59,
    "kept": 5
   },
   {
@@ -2684,8 +2630,8 @@
    "home": "https://career.catchtable.co.kr/ko/home",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 42,
-   "kept": 3
+   "total": 41,
+   "kept": 2
   },
   {
    "id": "devsisters",
@@ -2769,7 +2715,7 @@
    "home": "https://channel.io/kr/careers",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 50,
+   "total": 51,
    "kept": 0
   },
   {
@@ -2796,7 +2742,7 @@
    "home": "https://www.krafton.com/careers/jobs/",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 57,
+   "total": 56,
    "kept": 4
   },
   {
