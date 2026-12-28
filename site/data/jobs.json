@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-28T17:53+09:00",
+ "updated": "2026-12-29T04:30+09:00",
  "jobs": [
+  {
+   "id": "daangn:8155959003",
+   "source": "daangn",
+   "company": "당근",
+   "title": "Operations Manager (계약직) - 브랜딩",
+   "url": "https://careers.daangn.com/jobs/role/8155959003/",
+   "location": "",
+   "deadline": null,
+   "posted": null,
+   "role": "marketing",
+   "ai": false,
+   "exp": null,
+   "years": null,
+   "emp": "contract",
+   "status": "match",
+   "why": "",
+   "first_seen": "2026-12-29"
+  },
   {
    "id": "line:3210",
    "source": "line",
@@ -2384,25 +2402,26 @@
    "name": "네이버 계열",
    "home": "https://recruit.navercorp.com/rcrt/list.do",
    "status": "ok",
-   "last_ok": "2026-12-28",
-   "total": 31,
+   "last_ok": "2026-12-29",
+   "total": 30,
    "kept": 6
   },
   {
    "id": "kakao",
    "name": "카카오 계열",
    "home": "https://careers.kakao.com/jobs",
-   "status": "ok",
+   "status": "error",
    "last_ok": "2026-12-28",
-   "total": 98,
-   "kept": 16
+   "error": "<urlopen error timed out>",
+   "total": 0,
+   "kept": 0
   },
   {
    "id": "line",
    "name": "라인",
    "home": "https://careers.linecorp.com/ko/jobs",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 24,
    "kept": 2
   },
@@ -2411,7 +2430,7 @@
    "name": "쿠팡",
    "home": "https://www.coupang.jobs/kr/",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 351,
    "kept": 10
   },
@@ -2430,16 +2449,16 @@
    "name": "당근",
    "home": "https://careers.daangn.com/jobs/",
    "status": "ok",
-   "last_ok": "2026-12-28",
-   "total": 44,
-   "kept": 2
+   "last_ok": "2026-12-29",
+   "total": 45,
+   "kept": 3
   },
   {
    "id": "toss",
    "name": "토스 계열",
    "home": "https://toss.im/career/jobs",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 354,
    "kept": 28
   },
@@ -2448,7 +2467,7 @@
    "name": "직방",
    "home": "https://zigbang.career.greetinghr.com/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 14,
    "kept": 1
   },
@@ -2457,7 +2476,7 @@
    "name": "야놀자",
    "home": "https://yanolja.wd102.myworkdayjobs.com/ko-KR/External_Yanolja",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 4,
    "kept": 0
   },
@@ -2476,7 +2495,7 @@
    "name": "카카오페이",
    "home": "https://kakaopay.career.greetinghr.com/ko/main",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 40,
    "kept": 6
   },
@@ -2485,7 +2504,7 @@
    "name": "카카오모빌리티",
    "home": "https://kakaomobility.career.greetinghr.com/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 24,
    "kept": 4
   },
@@ -2494,7 +2513,7 @@
    "name": "카카오엔터프라이즈",
    "home": "https://careers.kakaoenterprise.com/ko/intro",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 13,
    "kept": 0
   },
@@ -2503,7 +2522,7 @@
    "name": "NHN 계열",
    "home": "https://careers.nhn.com/recruits",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 52,
    "kept": 3
   },
@@ -2512,7 +2531,7 @@
    "name": "KT 계열",
    "home": "https://recruit.kt.com/careers",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 20,
    "kept": 1
   },
@@ -2521,7 +2540,7 @@
    "name": "무신사·29CM",
    "home": "https://www.musinsacareers.com/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 104,
    "kept": 1
   },
@@ -2530,7 +2549,7 @@
    "name": "컬리",
    "home": "https://kurly.career.greetinghr.com/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 71,
    "kept": 2
   },
@@ -2539,7 +2558,7 @@
    "name": "올리브영",
    "home": "https://career.oliveyoung.com/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 187,
    "kept": 4
   },
@@ -2548,7 +2567,7 @@
    "name": "여기어때",
    "home": "https://gccompany.career.greetinghr.com/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 21,
    "kept": 0
   },
@@ -2557,7 +2576,7 @@
    "name": "마이리얼트립",
    "home": "https://myrealtrip.career.greetinghr.com/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 8,
    "kept": 3
   },
@@ -2566,7 +2585,7 @@
    "name": "버킷플레이스(오늘의집)",
    "home": "https://www.bucketplace.com/careers/",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 59,
    "kept": 5
   },
@@ -2575,7 +2594,7 @@
    "name": "쏘카",
    "home": "https://www.socarcorp.kr/careers/jobs",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 13,
    "kept": 0
   },
@@ -2584,7 +2603,7 @@
    "name": "업스테이지",
    "home": "https://careers.upstage.ai/ko/hiring",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 51,
    "kept": 14
   },
@@ -2593,7 +2612,7 @@
    "name": "한글과컴퓨터",
    "home": "https://hancom.career.greetinghr.com/ko/guide",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 2,
    "kept": 0
   },
@@ -2602,7 +2621,7 @@
    "name": "왓챠",
    "home": "https://watchateam.career.greetinghr.com/ko/intro",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 1,
    "kept": 0
   },
@@ -2611,7 +2630,7 @@
    "name": "캐치테이블",
    "home": "https://career.catchtable.co.kr/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 40,
    "kept": 2
   },
@@ -2620,7 +2639,7 @@
    "name": "데브시스터즈",
    "home": "https://careers.devsisters.com/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 0,
    "kept": 0
   },
@@ -2629,7 +2648,7 @@
    "name": "버즈빌",
    "home": "https://buzzvil.career.greetinghr.com/ko/home",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 11,
    "kept": 0
   },
@@ -2648,7 +2667,7 @@
    "name": "키다리스튜디오·레진",
    "home": "https://kstd-lezhin.career.greetinghr.com/ko/career",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 40,
    "kept": 13
   },
@@ -2677,7 +2696,7 @@
    "name": "요기요",
    "home": "https://wesangcareer.ninehire.site",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 10,
    "kept": 0
   },
@@ -2696,7 +2715,7 @@
    "name": "채널톡",
    "home": "https://channel.io/kr/careers",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 51,
    "kept": 0
   },
@@ -2705,7 +2724,7 @@
    "name": "아임웹",
    "home": "https://team.imweb.me/career",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 19,
    "kept": 0
   },
@@ -2714,7 +2733,7 @@
    "name": "뱅크샐러드",
    "home": "https://corp.banksalad.com/jobs/",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 28,
    "kept": 1
   },
@@ -2723,8 +2742,8 @@
    "name": "크래프톤",
    "home": "https://www.krafton.com/careers/jobs/",
    "status": "ok",
-   "last_ok": "2026-12-28",
-   "total": 37,
+   "last_ok": "2026-12-29",
+   "total": 33,
    "kept": 4
   },
   {
@@ -2732,7 +2751,7 @@
    "name": "넷마블 계열",
    "home": "https://career.netmarble.com/announce",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 33,
    "kept": 0
   },
@@ -2741,7 +2760,7 @@
    "name": "스마일게이트",
    "home": "https://careers.smilegate.com/apply/announce",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 116,
    "kept": 7
   },
@@ -2750,8 +2769,8 @@
    "name": "펄어비스",
    "home": "https://www.pearlabyss.com/ko-KR/Company/Careers/List",
    "status": "ok",
-   "last_ok": "2026-12-28",
-   "total": 24,
+   "last_ok": "2026-12-29",
+   "total": 23,
    "kept": 3
   },
   {
@@ -2759,7 +2778,7 @@
    "name": "네오위즈",
    "home": "https://jobs.lever.co/neowiz",
    "status": "ok",
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "total": 17,
    "kept": 1
   },
