@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:54+09:00",
+ "updated": "2026-12-28T16:32+09:00",
  "jobs": [
   {
    "id": "smilegate:6319",
@@ -2288,24 +2288,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "toss:6082255003",
-   "source": "toss",
-   "company": "토스씨엑스",
-   "title": "Operations Supporter (광고 심사)",
-   "url": "https://toss.im/career/job-detail?gh_jid=6082255003",
-   "location": "Seoul",
-   "deadline": null,
-   "posted": "2024-08-07",
-   "role": "marketing",
-   "ai": false,
-   "exp": null,
-   "years": null,
-   "emp": "contract",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "toss:6004757003",
    "source": "toss",
    "company": "토스페이먼츠",
@@ -2458,8 +2440,8 @@
    "home": "https://toss.im/career/jobs",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 354,
-   "kept": 29
+   "total": 353,
+   "kept": 28
   },
   {
    "id": "zigbang",
@@ -2558,7 +2540,7 @@
    "home": "https://career.oliveyoung.com/ko/home",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 188,
+   "total": 187,
    "kept": 4
   },
   {
@@ -2630,7 +2612,7 @@
    "home": "https://career.catchtable.co.kr/ko/home",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 41,
+   "total": 40,
    "kept": 2
   },
   {
@@ -2742,7 +2724,7 @@
    "home": "https://www.krafton.com/careers/jobs/",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 56,
+   "total": 41,
    "kept": 4
   },
   {
@@ -2760,7 +2742,7 @@
    "home": "https://careers.smilegate.com/apply/announce",
    "status": "ok",
    "last_ok": "2026-12-28",
-   "total": 115,
+   "total": 116,
    "kept": 7
   },
   {
