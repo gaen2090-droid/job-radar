@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-29T04:30+09:00",
+ "updated": "2026-12-29T16:46+09:00",
  "jobs": [
+  {
+   "id": "nhn:4497956765105449156",
+   "source": "nhn",
+   "company": "NHN 여행박사",
+   "title": "호텔 안테룸서울 B사업부",
+   "url": "https://careers.nhn.com/recruits/4497956765105449156",
+   "location": "",
+   "deadline": null,
+   "posted": "2026-12-29",
+   "role": "biz",
+   "ai": false,
+   "exp": "any",
+   "years": null,
+   "emp": "regular",
+   "status": "match",
+   "why": "",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "naver:30005901",
+   "source": "naver",
+   "company": "SNOW",
+   "title": "[SNOW] 브라질 컨텐츠 마케터 (계약직)",
+   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005901",
+   "location": "",
+   "deadline": "2027-01-13",
+   "posted": "2026-12-29",
+   "role": "marketing",
+   "ai": false,
+   "exp": "any",
+   "years": null,
+   "emp": "contract",
+   "status": "match",
+   "why": "",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "line:3208",
+   "source": "line",
+   "company": "LINE Pay Plus",
+   "title": "LINE Pay Biz Ops & Project Manager",
+   "url": "https://careers.linecorp.com/ko/jobs/3208",
+   "location": "Bundang",
+   "deadline": null,
+   "posted": "2026-12-29",
+   "role": "pm",
+   "ai": false,
+   "exp": null,
+   "years": null,
+   "emp": "regular",
+   "status": "check",
+   "why": "경력 요건이 공고에 표시되지 않음",
+   "first_seen": "2026-12-29"
+  },
   {
    "id": "daangn:8155959003",
    "source": "daangn",
@@ -1190,22 +1244,22 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "toss:8209044003",
+   "id": "toss:8207974003",
    "source": "toss",
    "company": "토스증권",
-   "title": "IT Planning Manager",
-   "url": "https://toss.im/career/job-detail?gh_jid=8209044003",
+   "title": "Marketing Manager (Creative)",
+   "url": "https://toss.im/career/job-detail?gh_jid=8207974003",
    "location": "Seoul",
    "deadline": null,
    "posted": "2026-11-19",
-   "role": "pm",
+   "role": "marketing",
    "ai": false,
    "exp": null,
    "years": null,
    "emp": "regular",
    "status": "check",
    "why": "경력 요건이 공고에 표시되지 않음",
-   "first_seen": "2026-12-25"
+   "first_seen": "2026-12-29"
   },
   {
    "id": "upstage:245487",
@@ -1640,6 +1694,24 @@
    "first_seen": "2026-12-23"
   },
   {
+   "id": "toss:7996948003",
+   "source": "toss",
+   "company": "토스증권",
+   "title": "IT Planning Manager",
+   "url": "https://toss.im/career/job-detail?gh_jid=7996948003",
+   "location": "Seoul",
+   "deadline": null,
+   "posted": "2026-09-16",
+   "role": "pm",
+   "ai": false,
+   "exp": null,
+   "years": null,
+   "emp": "regular",
+   "status": "check",
+   "why": "경력 요건이 공고에 표시되지 않음",
+   "first_seen": "2026-12-29"
+  },
+  {
    "id": "oliveyoung:237237",
    "source": "oliveyoung",
    "company": "올리브영",
@@ -1656,24 +1728,6 @@
    "status": "match",
    "why": "",
    "first_seen": "2026-12-23"
-  },
-  {
-   "id": "krafton:8798984002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Research Div.] Data Project Manager (경력무관 / 인턴)",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8798984002",
-   "location": "Seoul; Seoul, South Korea",
-   "deadline": null,
-   "posted": "2026-09-13",
-   "role": "pm",
-   "ai": true,
-   "exp": "any",
-   "years": null,
-   "emp": "intern_convert",
-   "status": "match",
-   "why": "",
-   "first_seen": "2026-12-27"
   },
   {
    "id": "toss:7992206003",
@@ -2403,18 +2457,17 @@
    "home": "https://recruit.navercorp.com/rcrt/list.do",
    "status": "ok",
    "last_ok": "2026-12-29",
-   "total": 30,
-   "kept": 6
+   "total": 34,
+   "kept": 7
   },
   {
    "id": "kakao",
    "name": "카카오 계열",
    "home": "https://careers.kakao.com/jobs",
-   "status": "error",
-   "last_ok": "2026-12-28",
-   "error": "<urlopen error timed out>",
-   "total": 0,
-   "kept": 0
+   "status": "ok",
+   "last_ok": "2026-12-29",
+   "total": 99,
+   "kept": 16
   },
   {
    "id": "line",
@@ -2422,8 +2475,8 @@
    "home": "https://careers.linecorp.com/ko/jobs",
    "status": "ok",
    "last_ok": "2026-12-29",
-   "total": 24,
-   "kept": 2
+   "total": 25,
+   "kept": 3
   },
   {
    "id": "coupang",
@@ -2431,7 +2484,7 @@
    "home": "https://www.coupang.jobs/kr/",
    "status": "ok",
    "last_ok": "2026-12-29",
-   "total": 351,
+   "total": 353,
    "kept": 10
   },
   {
@@ -2459,8 +2512,8 @@
    "home": "https://toss.im/career/jobs",
    "status": "ok",
    "last_ok": "2026-12-29",
-   "total": 354,
-   "kept": 28
+   "total": 358,
+   "kept": 29
   },
   {
    "id": "zigbang",
@@ -2496,7 +2549,7 @@
    "home": "https://kakaopay.career.greetinghr.com/ko/main",
    "status": "ok",
    "last_ok": "2026-12-29",
-   "total": 40,
+   "total": 41,
    "kept": 6
   },
   {
@@ -2523,8 +2576,8 @@
    "home": "https://careers.nhn.com/recruits",
    "status": "ok",
    "last_ok": "2026-12-29",
-   "total": 52,
-   "kept": 3
+   "total": 57,
+   "kept": 4
   },
   {
    "id": "kt",
@@ -2541,7 +2594,7 @@
    "home": "https://www.musinsacareers.com/ko/home",
    "status": "ok",
    "last_ok": "2026-12-29",
-   "total": 104,
+   "total": 105,
    "kept": 1
   },
   {
@@ -2559,7 +2612,7 @@
    "home": "https://career.oliveyoung.com/ko/home",
    "status": "ok",
    "last_ok": "2026-12-29",
-   "total": 187,
+   "total": 188,
    "kept": 4
   },
   {
@@ -2743,8 +2796,8 @@
    "home": "https://www.krafton.com/careers/jobs/",
    "status": "ok",
    "last_ok": "2026-12-29",
-   "total": 33,
-   "kept": 4
+   "total": 22,
+   "kept": 3
   },
   {
    "id": "netmarble",
