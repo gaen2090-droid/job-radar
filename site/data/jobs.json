@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-30T01:50+09:00",
+ "updated": "2026-12-30T16:26+09:00",
  "jobs": [
+  {
+   "id": "oliveyoung:250185",
+   "source": "oliveyoung",
+   "company": "올리브영",
+   "title": "크리에이터 정산 및 활동 관리 담당자 (계약직)",
+   "url": "https://career.oliveyoung.com/ko/o/250185",
+   "location": "대한민국 서울특별시 용산구 한강대로 372",
+   "deadline": null,
+   "posted": "2026-12-30",
+   "role": "content",
+   "ai": false,
+   "exp": "new",
+   "years": null,
+   "emp": "contract",
+   "status": "match",
+   "why": "",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "kakaopay:250196",
+   "source": "kakaopay",
+   "company": "카카오페이",
+   "title": "[어시스턴트] 보험 서비스 운영 지원",
+   "url": "https://kakaopay.career.greetinghr.com/ko/o/250196",
+   "location": "경기도 성남시 분당구 판교역로 166",
+   "deadline": null,
+   "posted": "2026-12-30",
+   "role": "biz",
+   "ai": false,
+   "exp": "new",
+   "years": null,
+   "emp": "assistant",
+   "status": "check",
+   "why": "단기 근무하는 어시스턴트 직군이라 근무 기간과 시간 확인 필요",
+   "first_seen": "2026-12-30"
+  },
   {
    "id": "nhn:4497956765105449156",
    "source": "nhn",
@@ -170,7 +206,7 @@
    "title": "[LOST ARK Mobile] 중남미 스페인어 현지화 담당 (계약직)",
    "url": "https://careers.smilegate.com/apply/announce/view?seq=6089",
    "location": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-31",
    "posted": null,
    "role": "biz",
    "ai": false,
@@ -188,7 +224,7 @@
    "title": "[LOST ARK Mobile] 프랑스어 현지화 담당 (계약직)",
    "url": "https://careers.smilegate.com/apply/announce/view?seq=6086",
    "location": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-31",
    "posted": null,
    "role": "biz",
    "ai": false,
@@ -206,7 +242,7 @@
    "title": "[AI센터] AI 콘텐츠·서비스 관리 담당",
    "url": "https://careers.smilegate.com/apply/announce/view?seq=5938",
    "location": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-31",
    "posted": null,
    "role": "content",
    "ai": true,
@@ -1226,6 +1262,24 @@
    "first_seen": "2026-12-23"
   },
   {
+   "id": "toss:8209044003",
+   "source": "toss",
+   "company": "토스증권",
+   "title": "IT Planning Manager",
+   "url": "https://toss.im/career/job-detail?gh_jid=8209044003",
+   "location": "Seoul",
+   "deadline": null,
+   "posted": "2026-11-19",
+   "role": "pm",
+   "ai": false,
+   "exp": null,
+   "years": null,
+   "emp": "regular",
+   "status": "check",
+   "why": "경력 요건이 공고에 표시되지 않음",
+   "first_seen": "2026-12-30"
+  },
+  {
    "id": "toss:8207974003",
    "source": "toss",
    "company": "토스증권",
@@ -1674,24 +1728,6 @@
    "status": "check",
    "why": "경력 요건이 공고에 표시되지 않음",
    "first_seen": "2026-12-23"
-  },
-  {
-   "id": "toss:7996948003",
-   "source": "toss",
-   "company": "토스증권",
-   "title": "IT Planning Manager",
-   "url": "https://toss.im/career/job-detail?gh_jid=7996948003",
-   "location": "Seoul",
-   "deadline": null,
-   "posted": "2026-09-16",
-   "role": "pm",
-   "ai": false,
-   "exp": null,
-   "years": null,
-   "emp": "regular",
-   "status": "check",
-   "why": "경력 요건이 공고에 표시되지 않음",
-   "first_seen": "2026-12-29"
   },
   {
    "id": "oliveyoung:237237",
@@ -2457,7 +2493,7 @@
    "home": "https://careers.linecorp.com/ko/jobs",
    "status": "ok",
    "last_ok": "2026-12-30",
-   "total": 25,
+   "total": 26,
    "kept": 3
   },
   {
@@ -2466,7 +2502,7 @@
    "home": "https://www.coupang.jobs/kr/",
    "status": "ok",
    "last_ok": "2026-12-30",
-   "total": 353,
+   "total": 355,
    "kept": 10
   },
   {
@@ -2494,7 +2530,7 @@
    "home": "https://toss.im/career/jobs",
    "status": "ok",
    "last_ok": "2026-12-30",
-   "total": 357,
+   "total": 356,
    "kept": 29
   },
   {
@@ -2503,7 +2539,7 @@
    "home": "https://zigbang.career.greetinghr.com/ko/home",
    "status": "ok",
    "last_ok": "2026-12-30",
-   "total": 14,
+   "total": 12,
    "kept": 1
   },
   {
@@ -2531,8 +2567,8 @@
    "home": "https://kakaopay.career.greetinghr.com/ko/main",
    "status": "ok",
    "last_ok": "2026-12-30",
-   "total": 41,
-   "kept": 6
+   "total": 42,
+   "kept": 7
   },
   {
    "id": "kakaomobility",
@@ -2540,7 +2576,7 @@
    "home": "https://kakaomobility.career.greetinghr.com/ko/home",
    "status": "ok",
    "last_ok": "2026-12-30",
-   "total": 24,
+   "total": 25,
    "kept": 4
   },
   {
@@ -2576,7 +2612,7 @@
    "home": "https://www.musinsacareers.com/ko/home",
    "status": "ok",
    "last_ok": "2026-12-30",
-   "total": 106,
+   "total": 108,
    "kept": 1
   },
   {
@@ -2585,7 +2621,7 @@
    "home": "https://kurly.career.greetinghr.com/ko/home",
    "status": "ok",
    "last_ok": "2026-12-30",
-   "total": 71,
+   "total": 70,
    "kept": 2
   },
   {
@@ -2594,8 +2630,8 @@
    "home": "https://career.oliveyoung.com/ko/home",
    "status": "ok",
    "last_ok": "2026-12-30",
-   "total": 188,
-   "kept": 4
+   "total": 189,
+   "kept": 5
   },
   {
    "id": "yeogi",
@@ -2621,7 +2657,7 @@
    "home": "https://www.bucketplace.com/careers/",
    "status": "ok",
    "last_ok": "2026-12-30",
-   "total": 59,
+   "total": 57,
    "kept": 5
   },
   {
@@ -2666,7 +2702,7 @@
    "home": "https://career.catchtable.co.kr/ko/home",
    "status": "ok",
    "last_ok": "2026-12-30",
-   "total": 40,
+   "total": 38,
    "kept": 2
   },
   {
@@ -2787,7 +2823,7 @@
    "home": "https://career.netmarble.com/announce",
    "status": "ok",
    "last_ok": "2026-12-30",
-   "total": 34,
+   "total": 35,
    "kept": 0
   },
   {
