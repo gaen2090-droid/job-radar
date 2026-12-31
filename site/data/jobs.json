@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-31T04:13+09:00",
+ "updated": "2026-12-31T16:29+09:00",
  "jobs": [
+  {
+   "id": "pearlabyss:896",
+   "source": "pearlabyss",
+   "company": "펄어비스",
+   "title": "[서비스사업 인턴십] 글로벌서비스_운영/PM",
+   "url": "https://www.pearlabyss.com/ko-KR/Company/Careers/detail?_jobOpeningNo=896",
+   "location": "홈 원",
+   "deadline": "2027-01-13",
+   "posted": null,
+   "role": "pm",
+   "ai": false,
+   "exp": "new",
+   "years": null,
+   "emp": "intern",
+   "status": "check",
+   "why": "인턴 전환 여부가 공고에 표시되지 않음",
+   "first_seen": "2026-12-31"
+  },
   {
    "id": "oliveyoung:250185",
    "source": "oliveyoung",
@@ -36,6 +54,24 @@
    "status": "check",
    "why": "단기 근무하는 어시스턴트 직군이라 근무 기간과 시간 확인 필요",
    "first_seen": "2026-12-30"
+  },
+  {
+   "id": "kakaomobility:250256",
+   "source": "kakaomobility",
+   "company": "카카오모빌리티",
+   "title": "[Contract] 자율주행 차량 및 서비스 운영 보조",
+   "url": "https://kakaomobility.career.greetinghr.com/ko/o/250256",
+   "location": "경기도 성남시 분당구 판교역로 152",
+   "deadline": null,
+   "posted": "2026-12-30",
+   "role": "biz",
+   "ai": false,
+   "exp": "any",
+   "years": null,
+   "emp": "contract",
+   "status": "match",
+   "why": "",
+   "first_seen": "2026-12-31"
   },
   {
    "id": "nhn:4497956765105449156",
@@ -1226,6 +1262,24 @@
    "first_seen": "2026-12-23"
   },
   {
+   "id": "toss:8209044003",
+   "source": "toss",
+   "company": "토스증권",
+   "title": "IT Planning Manager",
+   "url": "https://toss.im/career/job-detail?gh_jid=8209044003",
+   "location": "Seoul",
+   "deadline": null,
+   "posted": "2026-11-19",
+   "role": "pm",
+   "ai": false,
+   "exp": null,
+   "years": null,
+   "emp": "regular",
+   "status": "check",
+   "why": "경력 요건이 공고에 표시되지 않음",
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "toss:8207974003",
    "source": "toss",
    "company": "토스증권",
@@ -1331,24 +1385,6 @@
    "emp": "regular",
    "status": "check",
    "why": "경력 요건이 공고에 표시되지 않음",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "kakao:S-4782",
-   "source": "kakao",
-   "company": "카카오페이",
-   "title": "[공동체] 카카오페이 프로덕트 매니저 - CS챗봇 & 에이전트 기획/운영",
-   "url": "https://careers.kakao.com/jobs/S-4782",
-   "location": "",
-   "deadline": null,
-   "posted": "2026-11-12",
-   "role": "pm",
-   "ai": true,
-   "exp": "career",
-   "years": 2,
-   "emp": "regular",
-   "status": "match",
-   "why": "",
    "first_seen": "2026-12-23"
   },
   {
@@ -1656,24 +1692,6 @@
    "status": "check",
    "why": "경력 요건이 공고에 표시되지 않음",
    "first_seen": "2026-12-23"
-  },
-  {
-   "id": "toss:7996948003",
-   "source": "toss",
-   "company": "토스증권",
-   "title": "IT Planning Manager",
-   "url": "https://toss.im/career/job-detail?gh_jid=7996948003",
-   "location": "Seoul",
-   "deadline": null,
-   "posted": "2026-09-16",
-   "role": "pm",
-   "ai": false,
-   "exp": null,
-   "years": null,
-   "emp": "regular",
-   "status": "check",
-   "why": "경력 요건이 공고에 표시되지 않음",
-   "first_seen": "2026-12-31"
   },
   {
    "id": "oliveyoung:237237",
@@ -2410,11 +2428,10 @@
    "id": "kakao",
    "name": "카카오 계열",
    "home": "https://careers.kakao.com/jobs",
-   "status": "error",
-   "last_ok": "2026-12-30",
-   "error": "<urlopen error timed out>",
-   "total": 0,
-   "kept": 0
+   "status": "ok",
+   "last_ok": "2026-12-31",
+   "total": 95,
+   "kept": 15
   },
   {
    "id": "line",
@@ -2422,7 +2439,7 @@
    "home": "https://careers.linecorp.com/ko/jobs",
    "status": "ok",
    "last_ok": "2026-12-31",
-   "total": 25,
+   "total": 24,
    "kept": 3
   },
   {
@@ -2431,7 +2448,7 @@
    "home": "https://www.coupang.jobs/kr/",
    "status": "ok",
    "last_ok": "2026-12-31",
-   "total": 356,
+   "total": 355,
    "kept": 10
   },
   {
@@ -2459,7 +2476,7 @@
    "home": "https://toss.im/career/jobs",
    "status": "ok",
    "last_ok": "2026-12-31",
-   "total": 355,
+   "total": 353,
    "kept": 29
   },
   {
@@ -2505,8 +2522,8 @@
    "home": "https://kakaomobility.career.greetinghr.com/ko/home",
    "status": "ok",
    "last_ok": "2026-12-31",
-   "total": 22,
-   "kept": 4
+   "total": 24,
+   "kept": 5
   },
   {
    "id": "kakaoenterprise",
@@ -2541,7 +2558,7 @@
    "home": "https://www.musinsacareers.com/ko/home",
    "status": "ok",
    "last_ok": "2026-12-31",
-   "total": 108,
+   "total": 106,
    "kept": 1
   },
   {
@@ -2559,7 +2576,7 @@
    "home": "https://career.oliveyoung.com/ko/home",
    "status": "ok",
    "last_ok": "2026-12-31",
-   "total": 189,
+   "total": 186,
    "kept": 5
   },
   {
@@ -2631,7 +2648,7 @@
    "home": "https://career.catchtable.co.kr/ko/home",
    "status": "ok",
    "last_ok": "2026-12-31",
-   "total": 38,
+   "total": 40,
    "kept": 2
   },
   {
@@ -2761,7 +2778,7 @@
    "home": "https://careers.smilegate.com/apply/announce",
    "status": "ok",
    "last_ok": "2026-12-31",
-   "total": 116,
+   "total": 114,
    "kept": 7
   },
   {
@@ -2770,8 +2787,8 @@
    "home": "https://www.pearlabyss.com/ko-KR/Company/Careers/List",
    "status": "ok",
    "last_ok": "2026-12-31",
-   "total": 23,
-   "kept": 3
+   "total": 24,
+   "kept": 4
   },
   {
    "id": "neowiz",
