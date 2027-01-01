@@ -1,6 +1,24 @@
 {
- "updated": "2027-01-01T09:53+09:00",
+ "updated": "2027-01-01T12:53+09:00",
  "jobs": [
+  {
+   "id": "kt:276738",
+   "source": "kt",
+   "company": "kt nasmedia",
+   "title": "[kt nasmedia] 2027년 1월 kt nasmedia 채용 (채용 시 마감)",
+   "url": "https://kt.recruiter.co.kr/career/jobs/138882",
+   "location": "",
+   "deadline": "2027-01-31",
+   "posted": null,
+   "role": "marketing",
+   "ai": false,
+   "exp": "new",
+   "years": null,
+   "emp": "regular",
+   "status": "match",
+   "why": "",
+   "first_seen": "2027-01-01"
+  },
   {
    "id": "pearlabyss:896",
    "source": "pearlabyss",
@@ -2531,8 +2549,8 @@
    "home": "https://recruit.kt.com/careers",
    "status": "ok",
    "last_ok": "2027-01-01",
-   "total": 8,
-   "kept": 0
+   "total": 9,
+   "kept": 1
   },
   {
    "id": "musinsa",
